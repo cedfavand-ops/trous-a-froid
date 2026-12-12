@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T16:51:42.969913+01:00",
+  "generated_at": "2026-12-12T16:56:55.255004+01:00",
   "run_time": "2026-12-10T00:00:00+01:00",
   "location": {
     "name": "Vallon d'Âne - Le Dévoluy",
@@ -87,14 +87,6 @@
       "temp_c": -6.6
     },
     "recent": [
-      {
-        "time": "2026-12-10T16:52:02+01:00",
-        "temp_c": 1.5
-      },
-      {
-        "time": "2026-12-10T16:53:58+01:00",
-        "temp_c": 1.8
-      },
       {
         "time": "2026-12-10T18:28:22+01:00",
         "temp_c": 1.6
@@ -534,11 +526,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -13.2,
-      "temp_850hpa_c": -1.2,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 4,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": false
     },
     {
       "time": "2026-12-12T19:00:00+01:00",
@@ -556,11 +549,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -12.9,
-      "temp_850hpa_c": -1.2,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 4,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": false
     },
     {
       "time": "2026-12-12T20:00:00+01:00",
@@ -578,11 +572,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -12.0,
-      "temp_850hpa_c": -1.1,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 4,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": false
     },
     {
       "time": "2026-12-12T21:00:00+01:00",
@@ -600,11 +595,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -11.9,
-      "temp_850hpa_c": -0.8,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 4,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": false
     },
     {
       "time": "2026-12-12T22:00:00+01:00",
@@ -622,11 +618,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -13.2,
-      "temp_850hpa_c": -0.4,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 4,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": false
     },
     {
       "time": "2026-12-12T23:00:00+01:00",
@@ -644,11 +641,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -14.3,
-      "temp_850hpa_c": 0.2,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 4,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": false
     },
     {
       "time": "2026-12-13T00:00:00+01:00",
@@ -666,11 +664,12 @@
       "cloud_cover_mid": 38,
       "cloud_cover_high": 0,
       "dew_point_c": -15.3,
-      "temp_850hpa_c": 1.0,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 4,
-      "picto": "peu-nuageux"
+      "picto": "peu-nuageux",
+      "is_day": false
     },
     {
       "time": "2026-12-13T01:00:00+01:00",
@@ -688,11 +687,12 @@
       "cloud_cover_mid": 53,
       "cloud_cover_high": 0,
       "dew_point_c": -16.1,
-      "temp_850hpa_c": 1.3,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 4,
-      "picto": "tres-nuageux"
+      "picto": "tres-nuageux",
+      "is_day": false
     },
     {
       "time": "2026-12-13T02:00:00+01:00",
@@ -710,11 +710,12 @@
       "cloud_cover_mid": 36,
       "cloud_cover_high": 0,
       "dew_point_c": -16.3,
-      "temp_850hpa_c": 1.3,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 4,
-      "picto": "peu-nuageux"
+      "picto": "peu-nuageux",
+      "is_day": false
     },
     {
       "time": "2026-12-13T03:00:00+01:00",
@@ -732,11 +733,12 @@
       "cloud_cover_mid": 9,
       "cloud_cover_high": 0,
       "dew_point_c": -16.4,
-      "temp_850hpa_c": 1.3,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 4,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": false
     },
     {
       "time": "2026-12-13T04:00:00+01:00",
@@ -754,11 +756,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -16.1,
-      "temp_850hpa_c": 1.6,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 4,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": false
     },
     {
       "time": "2026-12-13T05:00:00+01:00",
@@ -776,11 +779,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -15.3,
-      "temp_850hpa_c": 1.4,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 4,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": false
     },
     {
       "time": "2026-12-13T06:00:00+01:00",
@@ -798,11 +802,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -14.4,
-      "temp_850hpa_c": 1.8,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 4,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": false
     },
     {
       "time": "2026-12-13T07:00:00+01:00",
@@ -820,11 +825,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 71,
       "dew_point_c": -12.9,
-      "temp_850hpa_c": 1.9,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 4,
-      "picto": "voile"
+      "picto": "voile",
+      "is_day": false
     },
     {
       "time": "2026-12-13T08:00:00+01:00",
@@ -842,11 +848,12 @@
       "cloud_cover_mid": 60,
       "cloud_cover_high": 0,
       "dew_point_c": -12.0,
-      "temp_850hpa_c": 2.3,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 4,
-      "picto": "tres-nuageux"
+      "picto": "tres-nuageux",
+      "is_day": true
     },
     {
       "time": "2026-12-13T09:00:00+01:00",
@@ -864,11 +871,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 100,
       "dew_point_c": -11.0,
-      "temp_850hpa_c": 2.2,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 4,
-      "picto": "voile"
+      "picto": "voile",
+      "is_day": true
     },
     {
       "time": "2026-12-13T10:00:00+01:00",
@@ -886,11 +894,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 61,
       "dew_point_c": -8.3,
-      "temp_850hpa_c": 2.3,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 4,
-      "picto": "voile"
+      "picto": "voile",
+      "is_day": true
     },
     {
       "time": "2026-12-13T11:00:00+01:00",
@@ -908,11 +917,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -6.0,
-      "temp_850hpa_c": 2.8,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 4,
-      "picto": "peu-nuageux"
+      "picto": "peu-nuageux",
+      "is_day": true
     },
     {
       "time": "2026-12-13T12:00:00+01:00",
@@ -930,11 +940,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 18,
       "dew_point_c": -2.3,
-      "temp_850hpa_c": 3.3,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 4,
-      "picto": "tres-nuageux"
+      "picto": "tres-nuageux",
+      "is_day": true
     },
     {
       "time": "2026-12-13T13:00:00+01:00",
@@ -952,11 +963,12 @@
       "cloud_cover_mid": 59,
       "cloud_cover_high": 100,
       "dew_point_c": -1.2,
-      "temp_850hpa_c": 3.3,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 4,
-      "picto": "couvert"
+      "picto": "couvert",
+      "is_day": true
     },
     {
       "time": "2026-12-13T14:00:00+01:00",
@@ -974,11 +986,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -0.6,
-      "temp_850hpa_c": 3.3,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 4,
-      "picto": "couvert"
+      "picto": "couvert",
+      "is_day": true
     },
     {
       "time": "2026-12-13T15:00:00+01:00",
@@ -996,11 +1009,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 5,
       "dew_point_c": -0.1,
-      "temp_850hpa_c": 3.1,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 4,
-      "picto": "couvert"
+      "picto": "couvert",
+      "is_day": true
     },
     {
       "time": "2026-12-13T16:00:00+01:00",
@@ -1018,11 +1032,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 8,
       "dew_point_c": 0.1,
-      "temp_850hpa_c": 2.8,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 4,
-      "picto": "couvert"
+      "picto": "couvert",
+      "is_day": true
     },
     {
       "time": "2026-12-13T17:00:00+01:00",
@@ -1040,11 +1055,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -0.3,
-      "temp_850hpa_c": 2.8,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 4,
-      "picto": "couvert"
+      "picto": "couvert",
+      "is_day": false
     },
     {
       "time": "2026-12-13T18:00:00+01:00",
@@ -1062,11 +1078,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 100,
       "dew_point_c": -0.5,
-      "temp_850hpa_c": 2.8,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 4,
-      "picto": "couvert"
+      "picto": "couvert",
+      "is_day": false
     },
     {
       "time": "2026-12-13T19:00:00+01:00",
@@ -1084,11 +1101,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 100,
       "dew_point_c": -0.6,
-      "temp_850hpa_c": 2.4,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0.1,
       "snow_depth_cm": 4,
-      "picto": "neige"
+      "picto": "neige",
+      "is_day": false
     },
     {
       "time": "2026-12-13T20:00:00+01:00",
@@ -1106,11 +1124,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 100,
       "dew_point_c": -0.6,
-      "temp_850hpa_c": 2.4,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0.1,
       "snow_depth_cm": 4,
-      "picto": "neige"
+      "picto": "neige",
+      "is_day": false
     },
     {
       "time": "2026-12-13T21:00:00+01:00",
@@ -1128,11 +1147,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -0.5,
-      "temp_850hpa_c": 2.8,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 4,
-      "picto": "couvert"
+      "picto": "couvert",
+      "is_day": false
     },
     {
       "time": "2026-12-13T22:00:00+01:00",
@@ -1150,11 +1170,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -0.5,
-      "temp_850hpa_c": 2.3,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0.1,
       "snow_depth_cm": 4,
-      "picto": "neige"
+      "picto": "neige",
+      "is_day": false
     },
     {
       "time": "2026-12-13T23:00:00+01:00",
@@ -1172,11 +1193,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": 0.1,
-      "temp_850hpa_c": 2.1,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 3,
-      "picto": "couvert"
+      "picto": "couvert",
+      "is_day": false
     },
     {
       "time": "2026-12-14T00:00:00+01:00",
@@ -1194,11 +1216,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 35,
       "dew_point_c": -0.9,
-      "temp_850hpa_c": 2.3,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 3,
-      "picto": "couvert"
+      "picto": "couvert",
+      "is_day": false
     },
     {
       "time": "2026-12-14T01:00:00+01:00",
@@ -1216,11 +1239,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 40,
       "dew_point_c": -2.1,
-      "temp_850hpa_c": 2.4,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 3,
-      "picto": "tres-nuageux"
+      "picto": "tres-nuageux",
+      "is_day": false
     },
     {
       "time": "2026-12-14T02:00:00+01:00",
@@ -1238,11 +1262,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 33,
       "dew_point_c": -3.0,
-      "temp_850hpa_c": 2.4,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 3,
-      "picto": "peu-nuageux"
+      "picto": "peu-nuageux",
+      "is_day": false
     },
     {
       "time": "2026-12-14T03:00:00+01:00",
@@ -1260,11 +1285,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 2,
       "dew_point_c": -3.3,
-      "temp_850hpa_c": 2.3,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 3,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": false
     },
     {
       "time": "2026-12-14T04:00:00+01:00",
@@ -1282,11 +1308,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -3.0,
-      "temp_850hpa_c": 2.2,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 3,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": false
     },
     {
       "time": "2026-12-14T05:00:00+01:00",
@@ -1304,11 +1331,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -2.6,
-      "temp_850hpa_c": 2.2,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 3,
-      "picto": "peu-nuageux"
+      "picto": "peu-nuageux",
+      "is_day": false
     },
     {
       "time": "2026-12-14T06:00:00+01:00",
@@ -1326,11 +1354,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -3.9,
-      "temp_850hpa_c": 1.9,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 3,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": false
     },
     {
       "time": "2026-12-14T07:00:00+01:00",
@@ -1348,11 +1377,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 3,
       "dew_point_c": -5.5,
-      "temp_850hpa_c": 1.7,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 3,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": false
     },
     {
       "time": "2026-12-14T08:00:00+01:00",
@@ -1370,11 +1400,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 77,
       "dew_point_c": -5.7,
-      "temp_850hpa_c": 1.4,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 3,
-      "picto": "voile"
+      "picto": "voile",
+      "is_day": true
     },
     {
       "time": "2026-12-14T09:00:00+01:00",
@@ -1392,11 +1423,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 100,
       "dew_point_c": -5.5,
-      "temp_850hpa_c": 1.2,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 3,
-      "picto": "voile"
+      "picto": "voile",
+      "is_day": true
     },
     {
       "time": "2026-12-14T10:00:00+01:00",
@@ -1414,11 +1446,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 100,
       "dew_point_c": -6.8,
-      "temp_850hpa_c": 1.4,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 3,
-      "picto": "voile"
+      "picto": "voile",
+      "is_day": true
     },
     {
       "time": "2026-12-14T11:00:00+01:00",
@@ -1436,11 +1469,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 100,
       "dew_point_c": -8.6,
-      "temp_850hpa_c": 1.9,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 3,
-      "picto": "voile"
+      "picto": "voile",
+      "is_day": true
     },
     {
       "time": "2026-12-14T12:00:00+01:00",
@@ -1458,11 +1492,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 55,
       "dew_point_c": -9.2,
-      "temp_850hpa_c": 2.5,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 3,
-      "picto": "voile"
+      "picto": "voile",
+      "is_day": true
     },
     {
       "time": "2026-12-14T13:00:00+01:00",
@@ -1480,11 +1515,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 100,
       "dew_point_c": -7.8,
-      "temp_850hpa_c": 2.9,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 3,
-      "picto": "voile"
+      "picto": "voile",
+      "is_day": true
     },
     {
       "time": "2026-12-14T14:00:00+01:00",
@@ -1502,11 +1538,12 @@
       "cloud_cover_mid": 63,
       "cloud_cover_high": 100,
       "dew_point_c": -5.4,
-      "temp_850hpa_c": 3.3,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "couvert"
+      "picto": "couvert",
+      "is_day": true
     },
     {
       "time": "2026-12-14T15:00:00+01:00",
@@ -1524,11 +1561,12 @@
       "cloud_cover_mid": 67,
       "cloud_cover_high": 100,
       "dew_point_c": -5.1,
-      "temp_850hpa_c": 3.5,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "couvert"
+      "picto": "couvert",
+      "is_day": true
     },
     {
       "time": "2026-12-14T16:00:00+01:00",
@@ -1546,11 +1584,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 100,
       "dew_point_c": -5.0,
-      "temp_850hpa_c": 3.5,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "voile"
+      "picto": "voile",
+      "is_day": true
     },
     {
       "time": "2026-12-14T17:00:00+01:00",
@@ -1568,11 +1607,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 99,
       "dew_point_c": -4.8,
-      "temp_850hpa_c": 3.7,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "voile"
+      "picto": "voile",
+      "is_day": false
     },
     {
       "time": "2026-12-14T18:00:00+01:00",
@@ -1590,11 +1630,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 100,
       "dew_point_c": -4.9,
-      "temp_850hpa_c": 4.1,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "voile"
+      "picto": "voile",
+      "is_day": false
     },
     {
       "time": "2026-12-14T19:00:00+01:00",
@@ -1612,11 +1653,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 100,
       "dew_point_c": -5.2,
-      "temp_850hpa_c": 4.3,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "voile"
+      "picto": "voile",
+      "is_day": false
     },
     {
       "time": "2026-12-14T20:00:00+01:00",
@@ -1634,11 +1676,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 100,
       "dew_point_c": -5.1,
-      "temp_850hpa_c": 4.8,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "voile"
+      "picto": "voile",
+      "is_day": false
     },
     {
       "time": "2026-12-14T21:00:00+01:00",
@@ -1656,11 +1699,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 100,
       "dew_point_c": -4.7,
-      "temp_850hpa_c": 4.7,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "voile"
+      "picto": "voile",
+      "is_day": false
     },
     {
       "time": "2026-12-14T22:00:00+01:00",
@@ -1678,11 +1722,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 89,
       "dew_point_c": -4.3,
-      "temp_850hpa_c": 4.5,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "voile"
+      "picto": "voile",
+      "is_day": false
     },
     {
       "time": "2026-12-14T23:00:00+01:00",
@@ -1700,11 +1745,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -3.6,
-      "temp_850hpa_c": 4.3,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": false
     },
     {
       "time": "2026-12-15T00:00:00+01:00",
@@ -1722,11 +1768,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 5,
       "dew_point_c": -3.3,
-      "temp_850hpa_c": 4.6,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": false
     },
     {
       "time": "2026-12-15T01:00:00+01:00",
@@ -1744,11 +1791,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 15,
       "dew_point_c": -3.0,
-      "temp_850hpa_c": 4.9,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": false
     },
     {
       "time": "2026-12-15T02:00:00+01:00",
@@ -1766,11 +1814,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 28,
       "dew_point_c": -2.7,
-      "temp_850hpa_c": 5.4,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "peu-nuageux"
+      "picto": "peu-nuageux",
+      "is_day": false
     },
     {
       "time": "2026-12-15T03:00:00+01:00",
@@ -1788,11 +1837,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 27,
       "dew_point_c": -2.3,
-      "temp_850hpa_c": 6.3,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "peu-nuageux"
+      "picto": "peu-nuageux",
+      "is_day": false
     },
     {
       "time": "2026-12-15T04:00:00+01:00",
@@ -1810,11 +1860,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 36,
       "dew_point_c": -2.1,
-      "temp_850hpa_c": 7.0,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "peu-nuageux"
+      "picto": "peu-nuageux",
+      "is_day": false
     },
     {
       "time": "2026-12-15T05:00:00+01:00",
@@ -1832,11 +1883,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 33,
       "dew_point_c": -2.3,
-      "temp_850hpa_c": 7.4,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "peu-nuageux"
+      "picto": "peu-nuageux",
+      "is_day": false
     },
     {
       "time": "2026-12-15T06:00:00+01:00",
@@ -1854,11 +1906,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 48,
       "dew_point_c": -2.0,
-      "temp_850hpa_c": 8.1,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "voile"
+      "picto": "voile",
+      "is_day": false
     },
     {
       "time": "2026-12-15T07:00:00+01:00",
@@ -1876,11 +1929,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 25,
       "dew_point_c": -1.8,
-      "temp_850hpa_c": 8.3,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "peu-nuageux"
+      "picto": "peu-nuageux",
+      "is_day": false
     },
     {
       "time": "2026-12-15T08:00:00+01:00",
@@ -1898,11 +1952,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 3,
       "dew_point_c": -1.5,
-      "temp_850hpa_c": 8.9,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": true
     },
     {
       "time": "2026-12-15T09:00:00+01:00",
@@ -1920,11 +1975,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 7,
       "dew_point_c": -1.1,
-      "temp_850hpa_c": 9.4,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": true
     },
     {
       "time": "2026-12-15T10:00:00+01:00",
@@ -1942,11 +1998,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 9,
       "dew_point_c": -0.6,
-      "temp_850hpa_c": 9.4,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": true
     },
     {
       "time": "2026-12-15T11:00:00+01:00",
@@ -1964,11 +2021,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 5,
       "dew_point_c": 0.1,
-      "temp_850hpa_c": 9.5,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": true
     },
     {
       "time": "2026-12-15T12:00:00+01:00",
@@ -1986,11 +2044,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 1,
       "dew_point_c": 0.1,
-      "temp_850hpa_c": 9.8,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": true
     },
     {
       "time": "2026-12-15T13:00:00+01:00",
@@ -2008,11 +2067,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": 0.8,
-      "temp_850hpa_c": 10.0,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": true
     },
     {
       "time": "2026-12-15T14:00:00+01:00",
@@ -2030,11 +2090,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": 1.6,
-      "temp_850hpa_c": 10.1,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": true
     },
     {
       "time": "2026-12-15T15:00:00+01:00",
@@ -2052,11 +2113,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 1,
       "dew_point_c": -1.3,
-      "temp_850hpa_c": 10.1,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": true
     },
     {
       "time": "2026-12-15T16:00:00+01:00",
@@ -2074,11 +2136,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -4.0,
-      "temp_850hpa_c": 10.1,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": true
     },
     {
       "time": "2026-12-15T17:00:00+01:00",
@@ -2096,11 +2159,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -6.1,
-      "temp_850hpa_c": 10.3,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": false
     },
     {
       "time": "2026-12-15T18:00:00+01:00",
@@ -2118,11 +2182,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -5.3,
-      "temp_850hpa_c": 10.4,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": false
     },
     {
       "time": "2026-12-15T19:00:00+01:00",
@@ -2140,11 +2205,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -5.6,
-      "temp_850hpa_c": 10.4,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": false
     },
     {
       "time": "2026-12-15T20:00:00+01:00",
@@ -2162,11 +2228,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -4.8,
-      "temp_850hpa_c": 10.4,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": false
     },
     {
       "time": "2026-12-15T21:00:00+01:00",
@@ -2184,11 +2251,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -3.6,
-      "temp_850hpa_c": 10.3,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": false
     },
     {
       "time": "2026-12-15T22:00:00+01:00",
@@ -2206,11 +2274,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -3.2,
-      "temp_850hpa_c": 10.1,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": false
     },
     {
       "time": "2026-12-15T23:00:00+01:00",
@@ -2228,11 +2297,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -3.4,
-      "temp_850hpa_c": 10.1,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": false
     },
     {
       "time": "2026-12-16T00:00:00+01:00",
@@ -2250,11 +2320,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -3.8,
-      "temp_850hpa_c": 10.0,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": false
     },
     {
       "time": "2026-12-16T01:00:00+01:00",
@@ -2272,11 +2343,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 1,
       "dew_point_c": -4.2,
-      "temp_850hpa_c": 9.9,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": false
     },
     {
       "time": "2026-12-16T02:00:00+01:00",
@@ -2294,11 +2366,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 1,
       "dew_point_c": -4.5,
-      "temp_850hpa_c": 9.7,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": false
     },
     {
       "time": "2026-12-16T03:00:00+01:00",
@@ -2316,11 +2389,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 13,
       "dew_point_c": -4.4,
-      "temp_850hpa_c": 9.3,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": false
     },
     {
       "time": "2026-12-16T04:00:00+01:00",
@@ -2338,11 +2412,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 26,
       "dew_point_c": -4.2,
-      "temp_850hpa_c": 8.9,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "peu-nuageux"
+      "picto": "peu-nuageux",
+      "is_day": false
     },
     {
       "time": "2026-12-16T05:00:00+01:00",
@@ -2360,11 +2435,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 33,
       "dew_point_c": -4.0,
-      "temp_850hpa_c": 8.7,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "peu-nuageux"
+      "picto": "peu-nuageux",
+      "is_day": false
     },
     {
       "time": "2026-12-16T06:00:00+01:00",
@@ -2382,11 +2458,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 21,
       "dew_point_c": -3.5,
-      "temp_850hpa_c": 8.3,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "peu-nuageux"
+      "picto": "peu-nuageux",
+      "is_day": false
     },
     {
       "time": "2026-12-16T07:00:00+01:00",
@@ -2404,11 +2481,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 51,
       "dew_point_c": -3.5,
-      "temp_850hpa_c": 8.1,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "voile"
+      "picto": "voile",
+      "is_day": false
     },
     {
       "time": "2026-12-16T08:00:00+01:00",
@@ -2426,11 +2504,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 40,
       "dew_point_c": -3.4,
-      "temp_850hpa_c": 7.7,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "voile"
+      "picto": "voile",
+      "is_day": true
     },
     {
       "time": "2026-12-16T09:00:00+01:00",
@@ -2448,11 +2527,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 42,
       "dew_point_c": -3.2,
-      "temp_850hpa_c": 7.4,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "voile"
+      "picto": "voile",
+      "is_day": true
     },
     {
       "time": "2026-12-16T10:00:00+01:00",
@@ -2470,11 +2550,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 19,
       "dew_point_c": -2.8,
-      "temp_850hpa_c": 7.1,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": true
     },
     {
       "time": "2026-12-16T11:00:00+01:00",
@@ -2492,11 +2573,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 9,
       "dew_point_c": -2.2,
-      "temp_850hpa_c": 7.0,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": true
     },
     {
       "time": "2026-12-16T12:00:00+01:00",
@@ -2514,11 +2596,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 11,
       "dew_point_c": -1.9,
-      "temp_850hpa_c": 6.9,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 1,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": true
     },
     {
       "time": "2026-12-16T13:00:00+01:00",
@@ -2536,11 +2619,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 12,
       "dew_point_c": -1.7,
-      "temp_850hpa_c": 6.8,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 1,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": true
     },
     {
       "time": "2026-12-16T14:00:00+01:00",
@@ -2558,11 +2642,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 10,
       "dew_point_c": -1.8,
-      "temp_850hpa_c": 6.8,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 1,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": true
     },
     {
       "time": "2026-12-16T15:00:00+01:00",
@@ -2580,11 +2665,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 3,
       "dew_point_c": -1.5,
-      "temp_850hpa_c": 6.8,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 1,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": true
     },
     {
       "time": "2026-12-16T16:00:00+01:00",
@@ -2602,11 +2688,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 11,
       "dew_point_c": -1.4,
-      "temp_850hpa_c": 6.8,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 1,
-      "picto": "clair"
+      "picto": "clair",
+      "is_day": true
     },
     {
       "time": "2026-12-16T17:00:00+01:00",
@@ -2624,11 +2711,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 61,
       "dew_point_c": -2.5,
-      "temp_850hpa_c": 6.6,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 1,
-      "picto": "voile"
+      "picto": "voile",
+      "is_day": false
     }
   ]
 }
