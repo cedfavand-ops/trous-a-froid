@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T16:28:51.254251+01:00",
+  "generated_at": "2026-12-12T16:51:42.969913+01:00",
   "run_time": "2026-12-10T00:00:00+01:00",
   "location": {
     "name": "Tignes - Pramécou",
@@ -85,30 +85,10 @@
   "live": {
     "available": true,
     "latest": {
-      "time": "2026-12-12T16:04:55+01:00",
+      "time": "2026-12-12T16:34:55+01:00",
       "temp_c": -10.2
     },
     "recent": [
-      {
-        "time": "2026-12-10T16:32:54+01:00",
-        "temp_c": -3.7
-      },
-      {
-        "time": "2026-12-10T16:34:50+01:00",
-        "temp_c": -3.4
-      },
-      {
-        "time": "2026-12-10T16:37:54+01:00",
-        "temp_c": -3.8
-      },
-      {
-        "time": "2026-12-10T16:42:54+01:00",
-        "temp_c": -3.8
-      },
-      {
-        "time": "2026-12-10T16:47:54+01:00",
-        "temp_c": -3.8
-      },
       {
         "time": "2026-12-10T16:52:54+01:00",
         "temp_c": -3.9
@@ -2756,6 +2736,34 @@
       {
         "time": "2026-12-12T16:04:55+01:00",
         "temp_c": -10.2
+      },
+      {
+        "time": "2026-12-12T16:07:54+01:00",
+        "temp_c": -10.2
+      },
+      {
+        "time": "2026-12-12T16:12:54+01:00",
+        "temp_c": -10.2
+      },
+      {
+        "time": "2026-12-12T16:17:54+01:00",
+        "temp_c": -10.2
+      },
+      {
+        "time": "2026-12-12T16:22:54+01:00",
+        "temp_c": -10.3
+      },
+      {
+        "time": "2026-12-12T16:27:54+01:00",
+        "temp_c": -10.3
+      },
+      {
+        "time": "2026-12-12T16:32:54+01:00",
+        "temp_c": -10.5
+      },
+      {
+        "time": "2026-12-12T16:34:55+01:00",
+        "temp_c": -10.2
       }
     ]
   },
@@ -2788,7 +2796,7 @@
       "temp_corrected": -10.9,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -3.31,
+      "correction_offset_c": -3.29,
       "clarity": 0.1,
       "wind_speed": 21.2,
       "wind_gusts": 37.1,
@@ -2810,7 +2818,7 @@
       "temp_corrected": -12.8,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -5.31,
+      "correction_offset_c": -5.32,
       "clarity": 0.16,
       "wind_speed": 20.0,
       "wind_gusts": 34.2,
@@ -2832,7 +2840,7 @@
       "temp_corrected": -14.6,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -7.29,
+      "correction_offset_c": -7.32,
       "clarity": 0.23,
       "wind_speed": 18.9,
       "wind_gusts": 28.1,
@@ -2854,7 +2862,7 @@
       "temp_corrected": -14.7,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -7.6,
+      "correction_offset_c": -7.61,
       "clarity": 0.23,
       "wind_speed": 19.4,
       "wind_gusts": 24.5,
@@ -2873,10 +2881,10 @@
     {
       "time": "2026-12-12T23:00:00+01:00",
       "temp_raw": -6.9,
-      "temp_corrected": -14.4,
+      "temp_corrected": -14.3,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -7.47,
+      "correction_offset_c": -7.44,
       "clarity": 0.22,
       "wind_speed": 19.1,
       "wind_gusts": 24.1,
@@ -2895,10 +2903,10 @@
     {
       "time": "2026-12-13T00:00:00+01:00",
       "temp_raw": -6.8,
-      "temp_corrected": -12.6,
+      "temp_corrected": -12.5,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -5.75,
+      "correction_offset_c": -5.73,
       "clarity": 0.17,
       "wind_speed": 19.6,
       "wind_gusts": 22.7,
@@ -2920,7 +2928,7 @@
       "temp_corrected": -9.2,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -2.4,
+      "correction_offset_c": -2.39,
       "clarity": 0.08,
       "wind_speed": 21.4,
       "wind_gusts": 23.4,
@@ -3357,7 +3365,7 @@
     {
       "time": "2026-12-13T21:00:00+01:00",
       "temp_raw": -6.1,
-      "temp_corrected": -6.2,
+      "temp_corrected": -6.3,
       "corrected": true,
       "correction_period": "night",
       "correction_offset_c": -0.15,
@@ -3426,7 +3434,7 @@
       "temp_corrected": -7.4,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -0.22,
+      "correction_offset_c": -0.21,
       "clarity": 0.02,
       "wind_speed": 21.4,
       "wind_gusts": 42.5,
@@ -3470,7 +3478,7 @@
       "temp_corrected": -9.0,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -0.8,
+      "correction_offset_c": -0.81,
       "clarity": 0.06,
       "wind_speed": 19.1,
       "wind_gusts": 43.9,
@@ -3492,7 +3500,7 @@
       "temp_corrected": -11.1,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -2.63,
+      "correction_offset_c": -2.64,
       "clarity": 0.22,
       "wind_speed": 17.3,
       "wind_gusts": 43.6,
@@ -3511,10 +3519,10 @@
     {
       "time": "2026-12-14T04:00:00+01:00",
       "temp_raw": -8.6,
-      "temp_corrected": -15.5,
+      "temp_corrected": -15.6,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -6.95,
+      "correction_offset_c": -6.96,
       "clarity": 0.54,
       "wind_speed": 14.5,
       "wind_gusts": 38.9,
@@ -3668,7 +3676,7 @@
       "temp_corrected": -22.8,
       "corrected": true,
       "correction_period": "day",
-      "correction_offset_c": -15.16,
+      "correction_offset_c": -15.17,
       "clarity": 0.94,
       "wind_speed": 10.8,
       "wind_gusts": 20.9,
@@ -3690,7 +3698,7 @@
       "temp_corrected": -21.8,
       "corrected": true,
       "correction_period": "day",
-      "correction_offset_c": -14.6,
+      "correction_offset_c": -14.61,
       "clarity": 0.86,
       "wind_speed": 11.5,
       "wind_gusts": 22.7,
@@ -3734,7 +3742,7 @@
       "temp_corrected": -10.0,
       "corrected": true,
       "correction_period": "day",
-      "correction_offset_c": -3.52,
+      "correction_offset_c": -3.5,
       "clarity": 0.19,
       "wind_speed": 13.5,
       "wind_gusts": 24.5,
@@ -3800,7 +3808,7 @@
       "temp_corrected": -9.6,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -4.02,
+      "correction_offset_c": -4.03,
       "clarity": 0.22,
       "wind_speed": 11.5,
       "wind_gusts": 23.8,
@@ -3841,10 +3849,10 @@
     {
       "time": "2026-12-14T19:00:00+01:00",
       "temp_raw": -4.6,
-      "temp_corrected": -9.4,
+      "temp_corrected": -9.3,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -4.76,
+      "correction_offset_c": -4.74,
       "clarity": 0.25,
       "wind_speed": 8.7,
       "wind_gusts": 17.6,
@@ -3888,7 +3896,7 @@
       "temp_corrected": -8.2,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -4.28,
+      "correction_offset_c": -4.3,
       "clarity": 0.25,
       "wind_speed": 9.6,
       "wind_gusts": 17.3,
@@ -3910,7 +3918,7 @@
       "temp_corrected": -9.0,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -5.54,
+      "correction_offset_c": -5.55,
       "clarity": 0.33,
       "wind_speed": 8.1,
       "wind_gusts": 18.4,
@@ -4196,7 +4204,7 @@
       "temp_corrected": -13.0,
       "corrected": true,
       "correction_period": "day",
-      "correction_offset_c": -15.5,
+      "correction_offset_c": -15.51,
       "clarity": 0.96,
       "wind_speed": 10.3,
       "wind_gusts": 14.8,
@@ -4218,7 +4226,7 @@
       "temp_corrected": -13.6,
       "corrected": true,
       "correction_period": "day",
-      "correction_offset_c": -16.83,
+      "correction_offset_c": -16.84,
       "clarity": 0.99,
       "wind_speed": 10.1,
       "wind_gusts": 14.4,
@@ -4262,7 +4270,7 @@
       "temp_corrected": -15.2,
       "corrected": true,
       "correction_period": "day",
-      "correction_offset_c": -18.75,
+      "correction_offset_c": -18.69,
       "clarity": 1.0,
       "wind_speed": 6.8,
       "wind_gusts": 9.0,
@@ -4281,10 +4289,10 @@
     {
       "time": "2026-12-15T15:00:00+01:00",
       "temp_raw": 3.5,
-      "temp_corrected": -15.7,
+      "temp_corrected": -15.6,
       "corrected": true,
       "correction_period": "day",
-      "correction_offset_c": -19.23,
+      "correction_offset_c": -19.05,
       "clarity": 1.0,
       "wind_speed": 8.1,
       "wind_gusts": 9.4,
@@ -4724,7 +4732,7 @@
       "temp_corrected": -7.7,
       "corrected": true,
       "correction_period": "day",
-      "correction_offset_c": -9.25,
+      "correction_offset_c": -9.26,
       "clarity": 0.57,
       "wind_speed": 15.8,
       "wind_gusts": 23.0,
@@ -4746,7 +4754,7 @@
       "temp_corrected": -10.0,
       "corrected": true,
       "correction_period": "day",
-      "correction_offset_c": -11.87,
+      "correction_offset_c": -11.88,
       "clarity": 0.7,
       "wind_speed": 14.1,
       "wind_gusts": 23.8,
@@ -4787,10 +4795,10 @@
     {
       "time": "2026-12-16T14:00:00+01:00",
       "temp_raw": 2.1,
-      "temp_corrected": -16.5,
+      "temp_corrected": -16.4,
       "corrected": true,
       "correction_period": "day",
-      "correction_offset_c": -18.55,
+      "correction_offset_c": -18.5,
       "clarity": 0.99,
       "wind_speed": 9.8,
       "wind_gusts": 19.4,
@@ -4809,10 +4817,10 @@
     {
       "time": "2026-12-16T15:00:00+01:00",
       "temp_raw": 2.1,
-      "temp_corrected": -17.0,
+      "temp_corrected": -16.9,
       "corrected": true,
       "correction_period": "day",
-      "correction_offset_c": -19.15,
+      "correction_offset_c": -18.97,
       "clarity": 1.0,
       "wind_speed": 9.5,
       "wind_gusts": 18.7,
@@ -4831,10 +4839,10 @@
     {
       "time": "2026-12-16T16:00:00+01:00",
       "temp_raw": 2.0,
-      "temp_corrected": -16.3,
+      "temp_corrected": -15.9,
       "corrected": true,
       "correction_period": "day",
-      "correction_offset_c": -18.27,
+      "correction_offset_c": -17.93,
       "clarity": 0.99,
       "wind_speed": 10.2,
       "wind_gusts": 18.7,
