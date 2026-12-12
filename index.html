@@ -226,11 +226,19 @@ const STATIONS = [
 const PICTO_MAP = {
   "clair": "icons/clair.png", "peu-nuageux": "icons/peu-nuageux.png", "tres-nuageux": "icons/tres-nuageux.png",
   "couvert": "icons/couvert.png", "voile": "icons/voile.png", "pluie-faible": "icons/pluie-faible.png",
-  "pluie-forte": "icons/pluie-forte.png", "neige": "icons/neige.png", "brouillard": "icons/brouillard.png"
+  "pluie-forte": "icons/pluie-forte.png", "neige": "icons/neige.png", "brouillard": "icons/brouillard.png",
+  "clair-nuit": "icons/clair-nuit.png", "peu-nuageux-nuit": "icons/peu-nuageux-nuit.png",
+  "tres-nuageux-nuit": "icons/tres-nuageux-nuit.png", "voile-nuit": "icons/voile-nuit.png"
 };
+// Pictogrammes qui existent en version nuit (lune) ; les autres (couvert, pluie, neige, brouillard) sont communs.
+const NIGHT_VARIANTS = new Set(["clair", "peu-nuageux", "tres-nuageux", "voile"]);
+function pictoKey(h){
+  return (h.is_day === false && NIGHT_VARIANTS.has(h.picto)) ? h.picto + "-nuit" : h.picto;
+}
 const PICTO_LABEL = {
   "clair":"Ciel clair","peu-nuageux":"Peu nuageux","tres-nuageux":"Très nuageux","couvert":"Couvert",
-  "voile":"Ciel voilé","pluie-faible":"Pluie faible","pluie-forte":"Pluie forte","neige":"Neige","brouillard":"Brouillard"
+  "voile":"Ciel voilé","pluie-faible":"Pluie faible","pluie-forte":"Pluie forte","neige":"Neige","brouillard":"Brouillard",
+  "clair-nuit":"Ciel clair (nuit)","peu-nuageux-nuit":"Peu nuageux (nuit)","tres-nuageux-nuit":"Très nuageux (nuit)","voile-nuit":"Ciel voilé (nuit)"
 };
 
 let currentSlug = STATIONS[0].slug; // ou 'MAP' pour la vue carte
@@ -794,8 +802,9 @@ function render(data){
     const isNight = hourNum >= 19 || hourNum < 8;
     const tr = document.createElement('tr');
     if(isNight) tr.classList.add('night');
-    const pictoSrc = PICTO_MAP[h.picto] || '';
-    const pictoLabel = PICTO_LABEL[h.picto] || h.picto;
+    const pk = pictoKey(h);
+    const pictoSrc = PICTO_MAP[pk] || PICTO_MAP[h.picto] || '';
+    const pictoLabel = PICTO_LABEL[pk] || PICTO_LABEL[h.picto] || h.picto;
     tr.innerHTML = `
       <td>${fmtHour(h.time)}</td>
       <td>
