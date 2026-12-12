@@ -432,6 +432,17 @@ def clarity_factor(eff_cloud, wind_speed, cloud_floor=0.0):
     return cloud_c * wind_c
 
 
+def is_daylight(t, sunrise_by_date, sunset_by_date):
+    """True si le milieu de l'heure t est entre lever et coucher du soleil
+    (repli : 7h-18h locales si les heures de soleil du jour manquent)."""
+    mid = t + timedelta(minutes=30)
+    sr = sunrise_by_date.get(t.date())
+    ss = sunset_by_date.get(t.date())
+    if sr is None or ss is None:
+        return 7 <= t.hour < 18
+    return sr <= mid < ss
+
+
 def pick_picto(cloud_total, cloud_low, cloud_mid, cloud_high, precipitation, rain, snowfall, humidity, wind_speed):
     if snowfall and snowfall > 0.05:
         return "neige"
@@ -1209,6 +1220,7 @@ def process_station(station, now):
             "snow_cm": round(row["sn"], 1),
             "snow_depth_cm": round(snow_depth_by_time[t] * 100) if t in snow_depth_by_time else None,
             "picto": picto,
+            "is_day": is_daylight(t, sunrise_by_date, sunset_by_date),
         })
 
     # Neige : cumul des 24 dernières heures (modèle) + prévue 24 h + prévue sur toute l'échéance,
