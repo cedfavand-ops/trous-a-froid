@@ -125,6 +125,12 @@
   .live-tooltip-temp{font-weight:700;font-size:1.05rem;}
   #live-detail{margin-top:16px;}
   #live-detail .temp{font-size:.85rem;}
+  .map-days{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:10px;}
+  .map-days button{background:var(--card2);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:7px 16px;font-weight:600;cursor:pointer;text-transform:capitalize;}
+  .map-days button.active{background:var(--accent);color:#0b1220;border-color:var(--accent);}
+  #leaflet-map{height:640px;}
+  .map-tooltip .mt-name{font-size:.68rem;}
+  .map-tooltip .mt-line{font-size:1.02rem;font-weight:800;white-space:nowrap;}
   .map-tooltip{
     background:var(--card) !important; color:var(--text) !important; border:1px solid var(--line) !important;
     border-radius:8px !important; padding:4px 8px !important; font-size:.8rem !important;
@@ -188,8 +194,9 @@
   </div>
 
   <div id="map-view">
+    <div class="map-days" id="map-days"></div>
     <div id="leaflet-map"></div>
-    <div class="legend">Cliquer sur une station pour le détail jour par jour. Étiquette permanente : Tn (bleu) / Tx (rouge) des prochains jours, en °C.</div>
+    <div class="legend">Choisir le jour avec les boutons ci-dessus. Étiquette : Tn (bleu) / Tx (rouge) en °C. Cliquer sur un point pour le détail jour par jour. Là où les stations sont trop proches, l'étiquette apparaît au survol ; zoomer pour toutes les afficher.</div>
   </div>
 
   <div id="synth-view">
@@ -357,11 +364,6 @@ function renderTabs(){
   mapBtn.onclick = () => { currentSlug = 'MAP'; renderTabs(); showMapView(); loadMap(); };
   viewsBox.appendChild(mapBtn);
 
-  const liveBtn = document.createElement('button');
-  liveBtn.className = 'tab' + (currentSlug === 'LIVE' ? ' active' : '');
-  liveBtn.textContent = '🛰️ En direct';
-  liveBtn.onclick = () => { currentSlug = 'LIVE'; renderTabs(); showLiveView(); loadLiveMap(); };
-  viewsBox.appendChild(liveBtn);
 
   const efBtn = document.createElement('button');
   efBtn.className = 'tab' + (currentSlug === 'EFENTO' ? ' active' : '');
@@ -552,6 +554,45 @@ async function load(){
 // Nombre de jours affichés dans l'étiquette permanente de chaque station sur la carte.
 const MAP_DAYS = 4;
 
+// Étiquettes de la carte : une ligne Tn / Tx pour le jour choisi, placées
+// côté droite/gauche/haut/bas selon la place libre (évite les chevauchements).
+function layoutMapLabels(){
+  const map = window._leafletMap;
+  if (!map || !window._leafletMarkers) return;
+  const dayT = (window._mapDayList || [])[window._mapDayIdx || 0];
+  const W = 126, H = 46, G = 9;
+  const placed = [];
+  const hit = (r) => placed.some(q => r[0] < q[0] + q[2] && r[0] + r[2] > q[0] && r[1] < q[1] + q[3] && r[1] + r[3] > q[1]);
+  const size = map.getSize();
+  const items = window._leafletMarkers.map(m => ({ m, p: map.latLngToContainerPoint(m.getLatLng()) }));
+  items.forEach(({ p }) => placed.push([p.x - 7, p.y - 7, 14, 14]));
+  items.sort((a, b) => a.p.y - b.p.y);
+  items.forEach(({ m, p }) => {
+    const cands = [
+      ['right', [p.x + G, p.y - H / 2, W, H], [G + 2, 0]],
+      ['left', [p.x - G - W, p.y - H / 2, W, H], [-G - 2, 0]],
+      ['top', [p.x - W / 2, p.y - G - H, W, H], [0, -G - 2]],
+      ['bottom', [p.x - W / 2, p.y + G, W, H], [0, G + 2]],
+      ['right', [p.x + G, p.y - H - 2, W, H], [G + 2, -H / 2 - 2]],
+      ['right', [p.x + G, p.y + 2, W, H], [G + 2, H / 2 + 2]],
+      ['left', [p.x - G - W, p.y - H - 2, W, H], [-G - 2, -H / 2 - 2]],
+      ['left', [p.x - G - W, p.y + 2, W, H], [-G - 2, H / 2 + 2]]
+    ];
+    let pick = cands.find(c => !hit(c[1]) && c[1][0] >= 0 && c[1][0] + W <= size.x && c[1][1] >= 0 && c[1][1] + H <= size.y)
+      || cands.find(c => !hit(c[1]));
+    const crowded = !pick;       // pas de place : étiquette au survol seulement
+    if (!pick) pick = cands[0]; else placed.push(pick[1]);
+    const d = m._st.days.find(x => dayT && x.d.getTime() === dayT.getTime());
+    const tn = d && d.min !== null ? d.min.toFixed(1) : '—';
+    const tx = d && d.max !== null ? d.max.toFixed(1) : '—';
+    const short = m._st.name.replace(/^Doline (de |du )?/, '').split(' - ')[0].split(' – ')[0];
+    m.unbindTooltip();
+    m.bindTooltip(`<div class="mt-name">${short}</div><div class="mt-line"><span class="mt-tn">${tn}</span> / <span class="mt-tx">${tx}°C</span></div>`,
+      { permanent: !crowded, direction: pick[0], className: 'map-tooltip', offset: pick[2] });
+    if (!crowded) m.openTooltip();
+  });
+}
+
 async function loadMap(){
   document.getElementById('error').innerHTML = '';
   if (!window._leafletMap) {
@@ -584,14 +625,6 @@ async function loadMap(){
     bounds.push([lat, lon]);
 
     const days = groupExtremesWMO(data.hours || []);
-    const rows = days.slice(0, MAP_DAYS).map(d => {
-      const lbl = d.d.toLocaleDateString('fr-FR', { weekday: 'short', day: 'numeric', timeZone: 'UTC' });
-      const tn = d.min !== null ? d.min.toFixed(1) + '°C' : '—';
-      const tx = d.max !== null ? d.max.toFixed(1) + '°C' : '—';
-      return `<div class="mt-row"><span class="mt-day">${lbl}</span><span class="mt-tn">${tn}</span><span class="mt-sep">/</span><span class="mt-tx">${tx}</span></div>`;
-    }).join('');
-    const tooltipLabel = `<div class="mt-name">${st.name}</div>${rows || '<div class="mt-row">—</div>'}`;
-
     let popupHtml = `<b>${st.name}</b>${data.location.elevation_m ? ' · ' + data.location.elevation_m + ' m' : ''}<br><br>`;
     days.forEach(d => {
       const lbl = d.d.toLocaleDateString('fr-FR', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' });
@@ -600,11 +633,37 @@ async function loadMap(){
       popupHtml += `${lbl} : <span class="popup-tn">${tnTxt}</span> / <span class="popup-tx">${txTxt}</span><br>`;
     });
 
-    const marker = L.marker([lat, lon]).addTo(window._leafletMap);
+    const marker = L.circleMarker([lat, lon], { radius: 6, color: '#fff', weight: 2, fillColor: '#38bdf8', fillOpacity: 1 }).addTo(window._leafletMap);
     marker.bindPopup(popupHtml);
-    marker.bindTooltip(tooltipLabel, { permanent: true, direction: 'top', className: 'map-tooltip', offset: [0, -8] });
+    marker._st = { name: st.name, days };
     window._leafletMarkers.push(marker);
   });
+
+  // Boutons de choix du jour (jours communs aux stations).
+  const dayList = [];
+  window._leafletMarkers.forEach(m => m._st.days.forEach(d => {
+    if (!dayList.some(x => x.getTime() === d.d.getTime())) dayList.push(d.d);
+  }));
+  dayList.sort((a, b) => a - b);
+  // On ne garde que les jours renseignés par la majorité des stations (le jour
+  // en cours, tronqué, est écarté) et on affiche le premier par défaut.
+  const nSt = window._leafletMarkers.length;
+  const full = dayList.filter(t => window._leafletMarkers.filter(m => m._st.days.some(d => d.d.getTime() === t.getTime() && d.min !== null && d.max !== null)).length >= nSt / 2);
+  window._mapDayList = full.slice(0, MAP_DAYS);
+  if (window._mapDayIdx === undefined || window._mapDayIdx >= window._mapDayList.length) window._mapDayIdx = 0;
+  const bar = document.getElementById('map-days');
+  bar.innerHTML = '';
+  window._mapDayList.forEach((d, k) => {
+    const b = document.createElement('button');
+    b.textContent = d.toLocaleDateString('fr-FR', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' });
+    b.className = k === window._mapDayIdx ? 'active' : '';
+    b.onclick = () => { window._mapDayIdx = k; [...bar.children].forEach((c, n) => c.className = n === k ? 'active' : ''); layoutMapLabels(); };
+    bar.appendChild(b);
+  });
+  if (!window._mapHooked) {
+    window._mapHooked = true;
+    window._leafletMap.on('zoomend moveend', layoutMapLabels);
+  }
 
   if (bounds.length) {
     window._leafletMap.fitBounds(bounds, { padding: [50, 50] });
@@ -612,7 +671,7 @@ async function loadMap(){
     document.getElementById('error').innerHTML =
       '<div class="err">Impossible de charger les prévisions des stations pour la carte.</div>';
   }
-  setTimeout(() => window._leafletMap.invalidateSize(), 50);
+  setTimeout(() => { window._leafletMap.invalidateSize(); layoutMapLabels(); }, 80);
 }
 
 async function loadLiveMap(){
