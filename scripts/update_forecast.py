@@ -353,6 +353,35 @@ def fetch_snow_depth_by_time(station):
     return out
 
 
+def fetch_eu_precip_by_time(station):
+    """Pluie (mm) et neige fraîche (cm) horaires d'ICON-EU, servant de 2e avis
+    pour la "fourchette" de cumul quotidien affichée dans l'interface.
+    Requête séparée et tolérante : {} si indisponible (jamais bloquant).
+    Retourne {datetime_local: (pluie_mm, neige_cm)}."""
+    out = {}
+    params = {
+        "latitude": station["lat"],
+        "longitude": station["lon"],
+        "hourly": "rain,snowfall",
+        "models": TEMP_850HPA_MODEL,
+        "timezone": "Europe/Berlin",
+        "forecast_days": CH2_FORECAST_DAYS + 2,
+        "past_days": 2,
+    }
+    if station.get("elevation_m") is not None:
+        params["elevation"] = station["elevation_m"]
+    try:
+        data = http_get_json("https://api.open-meteo.com/v1/forecast?" + urllib.parse.urlencode(params))
+        hh = data.get("hourly", {})
+        for t_str, r, s in zip(hh.get("time", []), hh.get("rain", []), hh.get("snowfall", [])):
+            if r is None and s is None:
+                continue
+            out[parse_iso_local(t_str)] = (r or 0.0, s or 0.0)
+    except Exception as e:
+        print(f"[warn] [{station['slug']}] précipitations ICON-EU indisponibles : {e}", file=sys.stderr)
+    return out
+
+
 def index_850hpa_by_time(om850):
     """Retourne {datetime_local: temperature_850hPa}, ou {} si la requête a
     échoué ou renvoyé une forme inattendue - l'affichage doit simplement se
@@ -1040,6 +1069,7 @@ def process_station(station, now):
     om850 = fetch_850hpa_temp(station["lat"], station["lon"], forecast_days=CH2_FORECAST_DAYS + 2)
     temp850_by_time = index_850hpa_by_time(om850)
     snow_depth_by_time = fetch_snow_depth_by_time(station)
+    eu_precip_by_time = fetch_eu_precip_by_time(station)
 
     daily_dates = [datetime.fromisoformat(d).date() for d in om["daily"]["time"]]
     sunrise_by_date, sunset_by_date = {}, {}
@@ -1219,6 +1249,8 @@ def process_station(station, now):
             "rain_mm": round(row["rn"], 1),
             "snow_cm": round(row["sn"], 1),
             "snow_depth_cm": round(snow_depth_by_time[t] * 100) if t in snow_depth_by_time else None,
+            "rain_eu_mm": round(eu_precip_by_time[t][0], 1) if t in eu_precip_by_time else None,
+            "snow_eu_cm": round(eu_precip_by_time[t][1], 1) if t in eu_precip_by_time else None,
             "picto": picto,
             "is_day": is_daylight(t, sunrise_by_date, sunset_by_date),
         })
