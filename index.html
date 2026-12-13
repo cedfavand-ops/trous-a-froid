@@ -182,8 +182,8 @@
     <div class="legend" id="legend"></div>
 
     <div class="chart-card">
-      <h2>Évolution de la température (corrigée)</h2>
-      <canvas id="chart"></canvas>
+      <h2>Évolution de la température corrigée · cliquer sur la légende pour afficher T850, vent, rafales</h2>
+      <div style="position:relative;height:460px;"><canvas id="chart"></canvas></div>
     </div>
   </div>
 
@@ -918,29 +918,132 @@ function render(data){
 function drawChart(hours){
   const ctx = document.getElementById('chart');
   const labels = hours.map(h => fmtHour(h.time));
-  const corrected = hours.map(h => h.temp_corrected);
-  const raw = hours.map(h => h.temp_raw);
+  const num = k => hours.map(h => (h[k] === null || h[k] === undefined) ? null : h[k]);
+  const corrected = num('temp_corrected').map((v, i) => v === null ? hours[i].temp_raw : v);
+  const raw = num('temp_raw');
+  const finite = corrected.filter(v => v !== null);
+  const iMin = corrected.indexOf(Math.min(...finite)), iMax = corrected.indexOf(Math.max(...finite));
+  const maxP = Math.max(1, ...hours.map(h => Math.max(h.rain_mm || 0, h.snow_cm || 0)));
+  const maxW = Math.max(30, ...hours.map(h => h.wind_gusts || 0));
+
+  // Fonds de nuit, séparateurs de jours, ligne 0 °C et repères Tn / Tx.
+  const decor = {
+    id: 'decor',
+    beforeDatasetsDraw(c){
+      const { ctx: g, chartArea: a, scales: { x, y } } = c;
+      if (!a) return;
+      g.save();
+      g.fillStyle = 'rgba(10,25,60,0.35)';
+      let start = null;
+      hours.forEach((h, i) => {
+        const night = h.is_day === false;
+        if (night && start === null) start = i;
+        if ((!night || i === hours.length - 1) && start !== null){
+          const end = night ? i : i - 1;
+          const x0 = x.getPixelForValue(start) - (x.getPixelForValue(1) - x.getPixelForValue(0)) / 2;
+          const x1 = x.getPixelForValue(end) + (x.getPixelForValue(1) - x.getPixelForValue(0)) / 2;
+          g.fillRect(Math.max(x0, a.left), a.top, Math.min(x1, a.right) - Math.max(x0, a.left), a.bottom - a.top);
+          start = null;
+        }
+      });
+      g.restore();
+    },
+    afterDatasetsDraw(c){
+      const { ctx: g, chartArea: a, scales: { x, y } } = c;
+      if (!a) return;
+      g.save();
+      // ligne 0 °C
+      if (y.min < 0 && y.max > 0){
+        const y0 = y.getPixelForValue(0);
+        g.strokeStyle = 'rgba(165,243,252,0.85)'; g.lineWidth = 1.5; g.setLineDash([6, 4]);
+        g.beginPath(); g.moveTo(a.left, y0); g.lineTo(a.right, y0); g.stroke();
+        g.setLineDash([]); g.fillStyle = '#a5f3fc'; g.font = '11px sans-serif';
+        g.fillText('0 °C', a.left + 4, y0 - 4);
+      }
+      // séparateurs de jours + date
+      let last = null;
+      g.font = '600 11px sans-serif';
+      hours.forEach((h, i) => {
+        const dk = (h.time || '').slice(0, 10);
+        if (dk !== last){
+          const px = x.getPixelForValue(i);
+          if (last !== null){
+            g.strokeStyle = 'rgba(255,255,255,0.25)'; g.lineWidth = 1;
+            g.beginPath(); g.moveTo(px, a.top); g.lineTo(px, a.bottom); g.stroke();
+          }
+          const d = new Date(dk + 'T12:00:00Z');
+          let nextI = hours.findIndex((hh, k) => k > i && (hh.time || '').slice(0, 10) !== dk);
+          if (nextI !== -1 && x.getPixelForValue(nextI) - px < 90){ last = dk; return; }
+          g.fillStyle = '#e2e8f0';
+          g.fillText(d.toLocaleDateString('fr-FR', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' }), Math.max(px + 4, a.left + 4), a.top + 12);
+          last = dk;
+        }
+      });
+      // valeurs min / max
+      [[iMin, '#7cc0ff', -10], [iMax, '#ff6b6b', -10]].forEach(([i, col, dy]) => {
+        if (i < 0) return;
+        const px = x.getPixelForValue(i), py = y.getPixelForValue(corrected[i]);
+        g.fillStyle = col; g.font = '700 13px sans-serif'; g.textAlign = 'center';
+        g.fillText(corrected[i].toFixed(1) + ' °C', Math.min(Math.max(px, a.left + 28), a.right - 28), py + dy);
+      });
+      g.restore();
+    }
+  };
+
   if(window._chart) window._chart.destroy();
   window._chart = new Chart(ctx, {
     type: 'line',
     data: {
       labels,
       datasets: [
-        { label: 'Température corrigée', data: corrected, borderColor: '#38bdf8',
-          backgroundColor: 'rgba(56,189,248,0.15)', fill: true, tension: 0.3, pointRadius: 2 },
-        { label: 'Modèle brut (ICON-CH1/CH2)', data: raw, borderColor: '#94a3b8',
-          borderDash: [4,4], pointRadius: 0, tension: 0.3 }
+        { label: 'Température corrigée', data: corrected, order: 1, yAxisID: 'y',
+          borderWidth: 3.5, tension: 0.35, pointRadius: 0, pointHoverRadius: 5,
+          borderColor: '#38bdf8', fill: { target: { value: 0 }, above: 'rgba(248,113,113,0.18)', below: 'rgba(56,189,248,0.22)' },
+          segment: { borderColor: c => tempColor((c.p0.parsed.y + c.p1.parsed.y) / 2) } },
+        { label: 'Modèle brut ICON', data: raw, order: 2, yAxisID: 'y', borderColor: '#cbd5e1',
+          borderDash: [5, 4], borderWidth: 1.8, pointRadius: 0, tension: 0.35 },
+        { label: 'Point de rosée', data: num('dew_point_c'), order: 3, yAxisID: 'y', borderColor: '#34d399',
+          borderWidth: 2, pointRadius: 0, tension: 0.35 },
+        { label: 'T 850 hPa', data: num('temp_850hpa_c'), order: 4, yAxisID: 'y', borderColor: '#fbbf24',
+          borderWidth: 1.8, borderDash: [2, 3], pointRadius: 0, tension: 0.35, hidden: true },
+        { label: 'Vent moyen (km/h)', data: num('wind_speed'), order: 5, yAxisID: 'yw', borderColor: '#fb923c',
+          borderWidth: 1.8, pointRadius: 0, tension: 0.35, hidden: true },
+        { label: 'Rafales (km/h)', data: num('wind_gusts'), order: 6, yAxisID: 'yw', borderColor: '#f472b6',
+          borderWidth: 1.4, borderDash: [3, 3], pointRadius: 0, tension: 0.35, hidden: true },
+        { type: 'bar', label: 'Pluie (mm/h)', data: hours.map(h => h.rain_mm || 0), order: 8, yAxisID: 'yp',
+          backgroundColor: 'rgba(56,189,248,0.75)', barPercentage: 1, categoryPercentage: 1 },
+        { type: 'bar', label: 'Neige (cm/h)', data: hours.map(h => h.snow_cm || 0), order: 7, yAxisID: 'yp',
+          backgroundColor: 'rgba(233,213,255,0.9)', barPercentage: 1, categoryPercentage: 1 }
       ]
     },
     options: {
-      responsive: true,
+      responsive: true, maintainAspectRatio: false,
       interaction: { mode: 'index', intersect: false },
-      plugins: { legend: { labels: { color: '#e2e8f0' } } },
+      plugins: {
+        legend: { labels: { color: '#eef2f7', usePointStyle: true, boxWidth: 10, padding: 14 } },
+        tooltip: {
+          backgroundColor: 'rgba(12,28,64,0.95)', titleColor: '#fff', bodyColor: '#e2e8f0', padding: 10,
+          callbacks: {
+            label: c => {
+              const v = c.parsed.y;
+              if (v === null || v === undefined) return null;
+              const u = c.dataset.label.includes('mm') ? ' mm' : c.dataset.label.includes('cm') ? ' cm'
+                : (c.dataset.label.includes('km/h') || c.dataset.label.startsWith('Rafales')) ? ' km/h' : ' °C';
+              if ((c.dataset.type === 'bar') && v === 0) return null;
+              return ' ' + c.dataset.label.replace(/ \((mm|cm|km)[^)]*\)/, '') + ' : ' + v.toFixed(1) + u;
+            }
+          }
+        }
+      },
       scales: {
-        x: { ticks: { color: '#94a3b8', maxRotation: 60, minRotation: 60 }, grid: { color: '#334155' } },
-        y: { ticks: { color: '#94a3b8' }, grid: { color: '#334155' } }
+        x: { ticks: { color: '#c3d0e6', maxRotation: 0, autoSkip: true, maxTicksLimit: 16 }, grid: { color: 'rgba(255,255,255,0.08)' } },
+        y: { position: 'left', ticks: { color: '#c3d0e6', callback: v => v + '°' }, grid: { color: 'rgba(255,255,255,0.12)' },
+             title: { display: true, text: 'Température (°C)', color: '#c3d0e6' }, grace: '14%' },
+        yp: { position: 'right', min: 0, max: maxP * 5, ticks: { display: false }, grid: { drawOnChartArea: false }, border: { display: false } },
+        yw: { position: 'right', min: 0, max: maxW * 1.3, ticks: { display: false }, grid: { drawOnChartArea: false }, border: { display: false } }
       }
-    }
+    },
+    plugins: [decor]
   });
 }
 
