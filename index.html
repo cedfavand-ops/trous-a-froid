@@ -9,13 +9,13 @@
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <style>
   :root{
-    --bg:#1e2a41; --card:#2b3a55; --card2:#34476a; --text:#eef2f7; --muted:#a8b5c9;
-    --accent:#38bdf8; --cold:#60a5fa; --warm:#f87171; --line:#4a5d7c;
+    --bg:#1d3a6e; --card:#2a4b82; --card2:#345a98; --text:#eef2f7; --muted:#a8b5c9;
+    --accent:#38bdf8; --cold:#60a5fa; --warm:#f87171; --line:#5577ad;
   }
   *{box-sizing:border-box;}
   body{
     margin:0; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;
-    background:linear-gradient(180deg,var(--bg),#16213a); color:var(--text); padding:16px;
+    background:linear-gradient(180deg,var(--bg),#16305c); color:var(--text); padding:16px;
   }
   header{max-width:1100px;margin:0 auto 14px;}
   .logo{height:170px;max-width:100%;object-fit:contain;margin:0 auto 12px;display:block;}
@@ -23,11 +23,26 @@
   header .meta{justify-content:center;}
   h1{font-size:1.5rem;margin:0 0 4px;}
   .sub{color:var(--muted);font-size:.9rem;}
-  .meta{display:flex;flex-wrap:wrap;gap:10px;margin-top:10px;font-size:.82rem;color:var(--muted);}
-  .meta span{background:var(--card);padding:4px 10px;border-radius:20px;}
+  .meta{margin-top:10px;font-size:.85rem;color:var(--muted);}
+  .meta .st-title{font-size:1.15rem;font-weight:700;color:var(--text);}
+  .meta .st-sub{font-size:.78rem;margin-top:2px;}
+  .meta .groups{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:10px;margin-top:12px;text-align:left;}
+  .meta .grp{background:var(--card);border-radius:12px;padding:10px 14px;}
+  .meta .grp h3{margin:0 0 6px;font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;color:var(--accent);font-weight:700;}
+  .meta .row{display:flex;justify-content:space-between;gap:10px;padding:2px 0;line-height:1.35;}
+  .meta .row .k{color:var(--muted);}
+  .meta .row .v{color:var(--text);font-weight:600;text-align:right;}
+  .meta .row .v small{font-weight:400;color:var(--muted);}
+  .meta details{margin-top:10px;text-align:left;}
+  .meta summary{cursor:pointer;color:var(--accent);font-size:.8rem;text-align:center;}
+  .meta details .grp{margin-top:8px;}
   .wrap{max-width:1100px;margin:0 auto;}
 
-  .tabs{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:14px;}
+  .tabs{margin-bottom:14px;}
+  .tabs .views{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:10px;}
+  .tabs .stations{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:6px;}
+  .tabs .views .tab{font-weight:600;color:var(--text);background:var(--card2);}
+  .tabs .stations .tab{padding:7px 8px;font-size:.82rem;text-align:center;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
   .tab{
     background:var(--card); color:var(--muted); border:1px solid var(--line);
     padding:8px 16px; border-radius:10px; cursor:pointer; font-size:.88rem;
@@ -76,6 +91,10 @@
   .minmax-day .day-label{font-size:.75rem;color:var(--muted);text-transform:capitalize;margin-bottom:6px;}
   .minmax-day .tn{color:#4da3ff;font-weight:800;font-size:1.3rem;white-space:nowrap;}
   .minmax-day .tx{color:#ff2a2a;font-weight:800;font-size:1.3rem;white-space:nowrap;}
+  .minmax-day .precip{margin-top:8px;padding-top:6px;border-top:1px solid var(--line);font-size:.85rem;display:flex;justify-content:center;gap:14px;flex-wrap:wrap;}
+  .minmax-day .precip .rain{color:#7dd3fc;font-weight:600;}
+  .minmax-day .precip .snow{color:#e9d5ff;font-weight:600;}
+  .minmax-day .precip .zero{color:var(--muted);font-weight:400;}
   .minmax-day .sep{color:var(--muted);margin:0 6px;font-size:1.3rem;}
 
   #map-view{display:none;}
@@ -316,37 +335,39 @@ function groupExtremesWMO(hours){
 
 function renderTabs(){
   const tabs = document.getElementById('tabs');
-  tabs.innerHTML = '';
+  tabs.innerHTML = '<div class="views" id="tabs-views"></div><div class="stations" id="tabs-stations"></div>';
+  const viewsBox = document.getElementById('tabs-views');
+  const stBox = document.getElementById('tabs-stations');
   STATIONS.forEach(st => {
     const btn = document.createElement('button');
     btn.className = 'tab' + (st.slug === currentSlug ? ' active' : '');
     btn.textContent = st.name;
     btn.onclick = () => { currentSlug = st.slug; renderTabs(); showStationView(); load(); };
-    tabs.appendChild(btn);
+    stBox.appendChild(btn);
   });
   const synthBtn = document.createElement('button');
   synthBtn.className = 'tab' + (currentSlug === 'SYNTH' ? ' active' : '');
   synthBtn.textContent = '📋 Synthèse';
   synthBtn.onclick = () => { currentSlug = 'SYNTH'; renderTabs(); showSynthView(); loadSynth(); };
-  tabs.appendChild(synthBtn);
+  viewsBox.appendChild(synthBtn);
 
   const mapBtn = document.createElement('button');
   mapBtn.className = 'tab' + (currentSlug === 'MAP' ? ' active' : '');
   mapBtn.textContent = '🗺️ Carte';
   mapBtn.onclick = () => { currentSlug = 'MAP'; renderTabs(); showMapView(); loadMap(); };
-  tabs.appendChild(mapBtn);
+  viewsBox.appendChild(mapBtn);
 
   const liveBtn = document.createElement('button');
   liveBtn.className = 'tab' + (currentSlug === 'LIVE' ? ' active' : '');
   liveBtn.textContent = '🛰️ En direct';
   liveBtn.onclick = () => { currentSlug = 'LIVE'; renderTabs(); showLiveView(); loadLiveMap(); };
-  tabs.appendChild(liveBtn);
+  viewsBox.appendChild(liveBtn);
 
   const efBtn = document.createElement('button');
   efBtn.className = 'tab' + (currentSlug === 'EFENTO' ? ' active' : '');
   efBtn.textContent = '🌡️ Efento';
   efBtn.onclick = () => { currentSlug = 'EFENTO'; renderTabs(); showEfentoView(); loadEfento(); };
-  tabs.appendChild(efBtn);
+  viewsBox.appendChild(efBtn);
 }
 
 function showStationView(){
@@ -679,19 +700,42 @@ function showLiveDetail(st, data){
   box.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
 }
 
+// Cumul pluie / neige d'une journée calendaire locale, en "fourchette" :
+// ICON-CH (modèle principal) vs ICON-EU (2e avis). Une seule valeur si les
+// deux sont proches ; pas de fourchette si ICON-EU manque.
+function precipRange(hours, dayStr){
+  const hs = hours.filter(h => (h.time || '').slice(0, 10) === dayStr);
+  if (!hs.length) return null;
+  const sum = k => hs.reduce((a, h) => a + (h[k] || 0), 0);
+  const nEu = hs.filter(h => h.rain_eu_mm !== null && h.rain_eu_mm !== undefined).length;
+  const chR = sum('rain_mm'), chS = sum('snow_cm');
+  const euOk = nEu >= 12;
+  const euR = euOk ? sum('rain_eu_mm') : null, euS = euOk ? sum('snow_eu_cm') : null;
+  return { chR, chS, euR, euS };
+}
+function fmtRange(a, b, unit){
+  if (b === null || b === undefined) b = a;
+  const lo = Math.min(a, b), hi = Math.max(a, b);
+  const r = v => (v < 10 ? v.toFixed(1) : Math.round(v).toString());
+  if (hi < 0.05) return `<span class="zero">0 ${unit}</span>`;
+  if (hi - lo < 0.15 || r(lo) === r(hi)) return `${r(hi)} ${unit}`;
+  return `${r(lo)}–${r(hi)} ${unit}`;
+}
 function renderMinMax(hours){
   // Tn/Tx par jour météorologique (18h UTC/18h UTC pour Tn, 6h UTC/6h UTC
-  // pour Tx) - seuls les jours dont la fenêtre est entièrement couverte par
-  // la période de prévision sont renvoyés par groupExtremesWMO.
+  // pour Tx). Les cumuls pluie/neige sont, eux, par jour calendaire local.
   const days = groupExtremesWMO(hours);
   const box = document.getElementById('minmax');
   box.innerHTML = days.map(({ d, min, max }) => {
     const label = d.toLocaleDateString('fr-FR', { weekday: 'short', day: 'numeric', month: 'short', timeZone: 'UTC' });
     const tnTxt = min !== null ? min.toFixed(1) + '°C' : '—';
     const txTxt = max !== null ? max.toFixed(1) + '°C' : '—';
+    const pr = precipRange(hours, d.toISOString().slice(0, 10));
+    const precip = pr ? `<div class="precip"><span class="rain">💧 ${fmtRange(pr.chR, pr.euR, 'mm')}</span><span class="snow">❄️ ${fmtRange(pr.chS, pr.euS, 'cm')}</span></div>` : '';
     return `<div class="minmax-day">
       <div class="day-label">${label}</div>
       <span class="tn">${tnTxt}</span><span class="sep">/</span><span class="tx">${txTxt}</span>
+      ${precip}
     </div>`;
   }).join('');
 }
@@ -711,11 +755,11 @@ function verifColor(diffC){
 // (nuit) ou "forecast_tx_c"/"observed_tx_c" (jour).
 function fmtVerifSpan(label, verif, forecastKey, observedKey){
   if (!verif || verif.diff_c === null || verif.diff_c === undefined) {
-    return `<span>${label} : n/a</span>`;
+    return `<div class="row"><span class="k">${label}</span><span class="v">n/a</span></div>`;
   }
   const sign = verif.diff_c >= 0 ? '+' : '';
-  return `<span>${label} : <b style="color:${verifColor(verif.diff_c)}">${sign}${verif.diff_c.toFixed(1)} °C</b>` +
-    ` <span style="color:var(--muted);">(prévu ${verif[forecastKey].toFixed(1)}°C / mesuré ${verif[observedKey].toFixed(1)}°C)</span></span>`;
+  return `<div class="row"><span class="k">${label}</span><span class="v"><span style="color:${verifColor(verif.diff_c)}">${sign}${verif.diff_c.toFixed(1)} °C</span>` +
+    ` <small>(prévu ${verif[forecastKey].toFixed(1)} / mesuré ${verif[observedKey].toFixed(1)})</small></span></div>`;
 }
 
 // Rampe de couleurs continue pour les températures (point de rosée, T850) :
@@ -760,28 +804,42 @@ function fmtSnowSpans(sn){
   const f = v => (v === null || v === undefined) ? 'n/a' : v.toFixed(1) + ' cm';
   let end = '';
   if (sn.forecast_end){
-    end = ' (jusqu\'au ' + new Date(sn.forecast_end).toLocaleString('fr-FR', {weekday:'short', day:'numeric', month:'short', hour:'2-digit', minute:'2-digit'}) + ')';
+    end = ' <small>(jusqu\'au ' + new Date(sn.forecast_end).toLocaleString('fr-FR', {weekday:'short', day:'numeric', hour:'2-digit', minute:'2-digit'}) + ')</small>';
   }
-  return `<span>❄️ Neige au sol : ${(() => { const d = (sn.depth_cm ?? sn.depth_now_cm); return (d === null || d === undefined) ? 'n/a' : d + ' cm'; })()} </span>`
-    + `<span>❄️ Neige fraîche (24h passées) : ${f(sn.fresh_24h_cm)}</span>`
-    + `<span>❄️ Neige prévue (24 prochaines h) : ${f(sn.forecast_24h_cm)}</span>`
-    + `<span>❄️ Neige prévue (toute l'échéance) : ${f(sn.forecast_total_cm)}${end}</span>`;
+  const d = (sn.depth_cm ?? sn.depth_now_cm);
+  const row = (k, v) => `<div class="row"><span class="k">${k}</span><span class="v">${v}</span></div>`;
+  return `<div class="grp"><h3>❄️ Neige</h3>`
+    + row('Au sol', (d === null || d === undefined) ? 'n/a' : d + ' cm')
+    + row('Fraîche (24 h passées)', f(sn.fresh_24h_cm))
+    + row('Prévue (24 h)', f(sn.forecast_24h_cm))
+    + row('Prévue (échéance)', f(sn.forecast_total_cm) + end)
+    + `</div>`;
 }
 
 function render(data){
   const meta = document.getElementById('meta');
   const genDate = data.generated_at ? new Date(data.generated_at).toLocaleString('fr-FR') : '—';
   const runDate = data.run_time ? new Date(data.run_time).toLocaleString('fr-FR') : '?';
+  const c = data.correction || {};
+  const fe = v => (v !== null && v !== undefined) ? v.toFixed(1) + ' °C' : 'n/a';
+  const row = (k, v) => `<div class="row"><span class="k">${k}</span><span class="v">${v}</span></div>`;
   meta.innerHTML = `
-    <span>${data.location.name}${data.location.elevation_m ? ' · ' + data.location.elevation_m + ' m' : ''}</span>
-    <span>Généré le ${genDate}</span>
-    <span>Run modèle : ${runDate}</span>
-    <span>Correction actuelle : ${data.correction.current_offset_c !== null ? data.correction.current_offset_c.toFixed(1) + ' °C' : 'inactive (conditions non réunies)'}</span>
-    <span>Dernière nuit apprise : ${data.correction.last_night_error_c !== null && data.correction.last_night_error_c !== undefined ? data.correction.last_night_error_c.toFixed(1) + ' °C (écart obs.−modèle)' : 'n/a'}</span>
-    ${data.day_correction ? `<span>Dernière journée apprise : ${data.day_correction.last_day_error_c !== null && data.day_correction.last_day_error_c !== undefined ? data.day_correction.last_day_error_c.toFixed(1) + ' °C (écart obs.−modèle, Tx)' : 'n/a'}</span>` : ''}
-    ${fmtVerifSpan('Fiabilité Tn (nuit dernière)', data.verification && data.verification.night, 'forecast_tn_c', 'observed_tn_c')}
-    ${fmtVerifSpan("Fiabilité Tx (journée d'hier)", data.verification && data.verification.day, 'forecast_tx_c', 'observed_tx_c')}
-    ${data.snow && data.snow.show ? fmtSnowSpans(data.snow) : ''}
+    <div class="st-title">${data.location.name}${data.location.elevation_m ? ' · ' + data.location.elevation_m + ' m' : ''}</div>
+    <div class="st-sub">Généré le ${genDate} · run modèle ${runDate}</div>
+    <div class="groups">
+      <div class="grp"><h3>🎯 Fiabilité de la dernière prévision</h3>
+        ${fmtVerifSpan('Tn (nuit dernière)', data.verification && data.verification.night, 'forecast_tn_c', 'observed_tn_c')}
+        ${fmtVerifSpan("Tx (journée d'hier)", data.verification && data.verification.day, 'forecast_tx_c', 'observed_tx_c')}
+      </div>
+      ${data.snow && data.snow.show ? fmtSnowSpans(data.snow) : ''}
+    </div>
+    <details><summary>⚙️ Détails de la correction</summary>
+      <div class="grp">
+        ${row('Correction actuelle', c.current_offset_c !== null && c.current_offset_c !== undefined ? c.current_offset_c.toFixed(1) + ' °C' : 'inactive')}
+        ${row('Dernière nuit apprise (obs.−modèle)', fe(c.last_night_error_c))}
+        ${data.day_correction ? row('Dernière journée apprise (Tx)', fe(data.day_correction.last_day_error_c)) : ''}
+      </div>
+    </details>
   `;
 
   const tbody = document.getElementById('rows');
