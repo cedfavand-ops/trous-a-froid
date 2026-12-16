@@ -14,9 +14,12 @@ import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
-# Emprise : Alpes françaises + Suisse + Jura (zone couverte par ICON-CH1).
-LAT_MIN, LAT_MAX, DLAT = 43.5, 48.0, 0.12
-LON_MIN, LON_MAX, DLON = 4.8, 10.8, 0.16
+# Emprise : Alpes (du Mercantour au Valais / Mont-Blanc), maille ~5 km.
+# Quota Open-Meteo gratuit : ~10 000 appels/jour (1 point = 1 appel). Avec
+# ~3 500 points et 2 passages/jour on reste à ~7 000/jour ; ne pas descendre
+# DLAT/DLON sans réduire l'emprise ou le nombre de passages.
+LAT_MIN, LAT_MAX, DLAT = 43.8, 46.9, 0.045
+LON_MIN, LON_MAX, DLON = 5.4, 8.4, 0.06
 # Échéances (heures après maintenant). ICON-CH1 va à ~33 h.
 FRAME_OFFSETS_H = [0, 6, 12, 18, 24, 30]
 BATCH = 100
@@ -28,7 +31,7 @@ def frange(a, b, step):
     return [round(a + i * step, 4) for i in range(n + 1)]
 
 
-def get_json(url, tries=3):
+def get_json(url, tries=4):
     last = None
     for k in range(tries):
         try:
@@ -37,7 +40,8 @@ def get_json(url, tries=3):
                 return json.load(r)
         except Exception as e:  # noqa
             last = e
-            time.sleep(3 * (k + 1))
+            # 429 = limite de débit : on attend la minute suivante
+            time.sleep(65 if "429" in str(e) else 3 * (k + 1))
     raise last
 
 
@@ -88,7 +92,7 @@ def main():
             for f, iso in enumerate(frames_iso):
                 grids[f][s + j] = depth_cm_at(loc, iso)
             ok += 1
-        time.sleep(0.5)
+        time.sleep(11)   # < 600 appels/minute (100 points par lot)
     valid = sum(1 for v in grids[0] if v >= 0)
     print(f"{ok}/{len(pts)} points reçus, {valid} valides à l'échéance 0")
     if valid == 0:
