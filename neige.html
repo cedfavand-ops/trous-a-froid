@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Neige au sol — ICON-CH1</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<style>
+  :root{--bg:#1d3a6e;--card:#2a4b82;--card2:#345a98;--text:#eef2f7;--muted:#b4c3dc;--accent:#38bdf8;--line:#5577ad;}
+  *{box-sizing:border-box;}
+  body{margin:0;font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;background:linear-gradient(180deg,var(--bg),#16305c);color:var(--text);padding:16px;min-height:100vh;}
+  .wrap{max-width:1100px;margin:0 auto;}
+  h1{font-size:1.4rem;text-align:center;margin:4px 0 4px;}
+  .sub{text-align:center;color:var(--muted);font-size:.85rem;margin-bottom:12px;}
+  .back{display:inline-block;margin-bottom:8px;color:var(--accent);text-decoration:none;font-weight:600;}
+  .bar{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-bottom:10px;}
+  .bar button{background:var(--card2);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:7px 14px;font-weight:600;cursor:pointer;}
+  .bar button.active{background:var(--accent);color:#0b1220;border-color:var(--accent);}
+  #map{height:680px;border-radius:14px;background:#16305c;}
+  #map .leaflet-tile-pane{filter:grayscale(.85) brightness(.78) contrast(.95);}
+  .legend{background:var(--card);border-radius:12px;padding:10px 14px;margin-top:12px;}
+  .legend .grad{height:16px;border-radius:8px;border:1px solid rgba(255,255,255,.35);}
+  .legend .ticks{display:flex;justify-content:space-between;font-size:.72rem;color:var(--muted);margin-top:4px;}
+  .note{color:var(--muted);font-size:.78rem;margin-top:10px;line-height:1.45;}
+  .probe{position:absolute;z-index:1000;right:12px;bottom:28px;background:rgba(18,40,84,.92);border:1px solid var(--line);border-radius:10px;padding:6px 12px;font-size:.95rem;font-weight:700;pointer-events:none;}
+  .probe small{display:block;font-weight:400;color:var(--muted);font-size:.7rem;}
+  .mapbox{position:relative;}
+  .snow-tip{background:var(--card)!important;color:var(--text)!important;border:1px solid var(--line)!important;font-weight:700;}
+  .snow-tip::before{display:none;}
+  .err{background:#7f1d1d;padding:10px 14px;border-radius:10px;margin:10px 0;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="index.html">← Retour aux prévisions</a>
+  <h1>❄️ Hauteur de neige au sol — ICON-CH1</h1>
+  <div class="sub" id="sub">Chargement…</div>
+  <div class="bar" id="frames"></div>
+  <div id="error"></div>
+  <div class="mapbox"><div id="map"></div><div class="probe" id="probe" style="display:none"></div></div>
+  <div class="legend">
+    <div class="grad" id="grad"></div>
+    <div class="ticks" id="ticks"></div>
+  </div>
+  <div class="note">Hauteur de neige modélisée par ICON-CH1 (MétéoSuisse, ~1 km), en cm, aux points d'une grille interpolée visuellement : le relief réel peut différer de celui du modèle, surtout en vallée et sur les crêtes. Les zones sans couleur ont moins de 1 cm de neige ou sont hors de l'emprise du modèle. Survoler la carte donne la valeur au point ; les ronds bleu foncé cerclés de blanc sont nos stations (valeur du modèle à la station).</div>
+</div>
+<script>
+const STATIONS = [
+  { slug: "greolieres", name: "Gréolières-les-Neiges" },
+  { slug: "chaud-clapier", name: "Doline de Chaud Clapier" },
+  { slug: "la-pesse", name: "La Pesse - Le Cernétrou" },
+  { slug: "tignes", name: "Tignes - Pramécou" },
+  { slug: "beuil", name: "Beuil - Cumba Clava" },
+  { slug: "stpaul", name: "Saint-Paul-le-Froid" },
+  { slug: "randon", name: "Châteauneuf-de-Randon" },
+  { slug: "devoluy", name: "Vallon d'Âne - Le Dévoluy" },
+  { slug: "prinsuejols", name: "Prinsuéjols - Malbouzon" },
+  { slug: "mejean", name: "Causse Méjean - Mas Saint-Chély" },
+  { slug: "praz-de-lys", name: "Le Praz de Lys - Lac de Roy" },
+  { slug: "darbounouse", name: "Combe de Darbounouse" },
+  { slug: "oscence", name: "Combe-de-l'Oscence" },
+  { slug: "moulin-de-courbet", name: "Moulin de Courbet" },
+  { slug: "saint-christol", name: "Saint-Christol" },
+  { slug: "solaison", name: "Doline de Solaison" }
+];
+
+// Dégradé : [cm, [r,g,b]]
+const RAMP = [
+  [1,[196,232,250]],[5,[140,205,242]],[10,[84,165,232]],[20,[52,118,222]],
+  [40,[58,80,205]],[70,[108,62,200]],[100,[160,58,190]],[150,[212,64,160]],
+  [200,[244,110,130]],[300,[255,186,170]],[450,[255,250,245]]
+];
+function colorAt(cm){
+  if (cm < 1) return null;
+  if (cm >= RAMP[RAMP.length-1][0]) return RAMP[RAMP.length-1][1];
+  for (let i = 1; i < RAMP.length; i++){
+    if (cm <= RAMP[i][0]){
+      const [v0,c0] = RAMP[i-1], [v1,c1] = RAMP[i];
+      const f = (cm - v0) / (v1 - v0);
+      return c0.map((c,k) => Math.round(c + (c1[k]-c)*f));
+    }
+  }
+}
+// Légende (échelle non linéaire : un cran par palier)
+(function(){
+  const stops = RAMP.map(([v,c],i) => `rgb(${c.join(',')}) ${(i/(RAMP.length-1)*100).toFixed(1)}%`);
+  document.getElementById('grad').style.background = `linear-gradient(90deg,${stops.join(',')})`;
+  document.getElementById('ticks').innerHTML = RAMP.map(([v]) => `<span>${v}${v===450?'+':''}</span>`).join('') + '<span style="margin-left:6px">cm</span>';
+})();
+
+const map = L.map('map', { zoomSnap: 0.25, minZoom: 5, maxZoom: 14 });
+L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · ICON-CH1 MétéoSuisse via Open-Meteo', maxZoom: 17
+}).addTo(map);
+map.createPane('snow'); map.getPane('snow').style.zIndex = 350;
+map.createPane('mk'); map.getPane('mk').style.zIndex = 650;
+
+let GRID = null, overlay = null, frameIdx = 0, stationLayers = [], stationInfo = [];
+
+function frameCanvas(fr){
+  const { nlat, nlon } = GRID;
+  const small = document.createElement('canvas'); small.width = nlon; small.height = nlat;
+  const g = small.getContext('2d'); const img = g.createImageData(nlon, nlat);
+  fr.cm.forEach((v, i) => {
+    const c = v >= 0 ? colorAt(v) : null;
+    const o = i * 4;
+    if (c){ img.data[o]=c[0]; img.data[o+1]=c[1]; img.data[o+2]=c[2]; img.data[o+3]=225; }
+  });
+  g.putImageData(img, 0, 0);
+  // agrandissement lissé (interpolation bilinéaire du navigateur)
+  const K = 16, big = document.createElement('canvas');
+  big.width = nlon * K; big.height = nlat * K;
+  const bg = big.getContext('2d'); bg.imageSmoothingEnabled = true; bg.imageSmoothingQuality = 'high';
+  bg.drawImage(small, 0, 0, big.width, big.height);
+  return big;
+}
+
+function showFrame(i){
+  frameIdx = i;
+  const fr = GRID.frames[i];
+  const { lat_north, lon_west, dlat, dlon, nlat, nlon } = GRID;
+  const bounds = [[lat_north - (nlat-1)*dlat - dlat/2, lon_west - dlon/2], [lat_north + dlat/2, lon_west + (nlon-1)*dlon + dlon/2]];
+  if (overlay) map.removeLayer(overlay);
+  overlay = L.imageOverlay(frameCanvas(fr).toDataURL('image/png'), bounds, { pane: 'snow', opacity: 0.92, interactive: false }).addTo(map);
+  [...document.getElementById('frames').children].forEach((b, k) => b.className = k === i ? 'active' : '');
+  const t = new Date(fr.time);
+  document.getElementById('sub').textContent = 'Valable ' + t.toLocaleString('fr-FR', { weekday:'long', day:'numeric', month:'long', hour:'2-digit', minute:'2-digit' })
+    + ' · modèle récupéré le ' + new Date(GRID.generated_at).toLocaleString('fr-FR', { day:'numeric', month:'short', hour:'2-digit', minute:'2-digit' });
+  stationLayers.forEach(l => map.removeLayer(l)); stationLayers = [];
+  stationInfo.forEach(s => {
+    const v = valueAt(s.lat, s.lon, fr);
+    const txt = v === null ? 'n/a' : v + ' cm';
+    const m = L.circleMarker([s.lat, s.lon], { pane: 'mk', radius: 6, color: '#fff', weight: 2, fillColor: '#0b1f4a', fillOpacity: 1 }).addTo(map);
+    m.bindTooltip(`${s.name}<br>${txt}`, { className: 'snow-tip', direction: 'top', offset: [0, -6] });
+    stationLayers.push(m);
+  });
+}
+
+function valueAt(lat, lon, fr){
+  const { lat_north, lon_west, dlat, dlon, nlat, nlon } = GRID;
+  const r = Math.round((lat_north - lat) / dlat), c = Math.round((lon - lon_west) / dlon);
+  if (r < 0 || c < 0 || r >= nlat || c >= nlon) return null;
+  const v = fr.cm[r * nlon + c];
+  return v < 0 ? null : v;
+}
+
+map.on('mousemove', e => {
+  if (!GRID) return;
+  const v = valueAt(e.latlng.lat, e.latlng.lng, GRID.frames[frameIdx]);
+  const p = document.getElementById('probe');
+  p.style.display = 'block';
+  p.innerHTML = (v === null ? 'hors modèle' : v + ' cm') + `<small>${e.latlng.lat.toFixed(2)}°N ${e.latlng.lng.toFixed(2)}°E</small>`;
+});
+map.on('mouseout', () => { document.getElementById('probe').style.display = 'none'; });
+
+async function init(){
+  try {
+    const r = await fetch('data/snow_map.json?_=' + Date.now());
+    if (!r.ok) throw new Error('data/snow_map.json introuvable : lancer le workflow « Carte neige au sol »');
+    GRID = await r.json();
+  } catch (e) {
+    document.getElementById('error').innerHTML = '<div class="err">' + e.message + '</div>';
+    document.getElementById('sub').textContent = '';
+    map.setView([46.2, 7.5], 6);
+    return;
+  }
+  const { lat_north, lon_west, dlat, dlon, nlat, nlon } = GRID;
+  map.fitBounds([[lat_north - (nlat-1)*dlat, lon_west], [lat_north, lon_west + (nlon-1)*dlon]]);
+  const bar = document.getElementById('frames');
+  GRID.frames.forEach((f, k) => {
+    const b = document.createElement('button');
+    b.textContent = f.offset_h === 0 ? 'Maintenant' : '+' + f.offset_h + ' h';
+    b.onclick = () => showFrame(k);
+    bar.appendChild(b);
+  });
+  // positions des stations
+  const res = await Promise.allSettled(STATIONS.map(s => fetch(`data/${s.slug}.json`).then(r => r.ok ? r.json() : Promise.reject())));
+  res.forEach((x, i) => {
+    if (x.status !== 'fulfilled' || !x.value.location) return;
+    stationInfo.push({ name: STATIONS[i].name, lat: x.value.location.lat, lon: x.value.location.lon });
+  });
+  showFrame(0);
+}
+init();
+</script>
+</body>
+</html>
