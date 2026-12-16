@@ -363,6 +363,11 @@ function renderTabs(){
   mapBtn.textContent = '🗺️ Carte';
   mapBtn.onclick = () => { currentSlug = 'MAP'; renderTabs(); showMapView(); loadMap(); };
   viewsBox.appendChild(mapBtn);
+  const snowBtn = document.createElement('button');
+  snowBtn.className = 'tab';
+  snowBtn.textContent = '❄️ Neige au sol';
+  snowBtn.onclick = () => { window.location.href = 'neige.html'; };
+  viewsBox.appendChild(snowBtn);
 
 
   const efBtn = document.createElement('button');
