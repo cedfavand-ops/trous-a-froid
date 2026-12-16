@@ -2,7 +2,7 @@ name: Carte neige au sol (ICON-CH1)
 
 on:
   schedule:
-    - cron: "20 */6 * * *"
+    - cron: "40 5,14 * * *"   # 2 passages/jour (quota Open-Meteo)
   workflow_dispatch: {}
 
 permissions:
@@ -11,6 +11,7 @@ permissions:
 jobs:
   snowmap:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
