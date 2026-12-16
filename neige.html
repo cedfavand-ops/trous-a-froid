@@ -43,7 +43,7 @@
     <div class="grad" id="grad"></div>
     <div class="ticks" id="ticks"></div>
   </div>
-  <div class="note">Hauteur de neige modélisée par ICON-CH1 (MétéoSuisse, ~1 km), en cm, aux points d'une grille interpolée visuellement : le relief réel peut différer de celui du modèle, surtout en vallée et sur les crêtes. Les zones sans couleur ont moins de 1 cm de neige ou sont hors de l'emprise du modèle. Survoler la carte donne la valeur au point ; les ronds bleu foncé cerclés de blanc sont nos stations (valeur du modèle à la station).</div>
+  <div class="note">Hauteur de neige modélisée par ICON-CH1 (MétéoSuisse, ~1 km), en cm, sur une grille d'environ 5 km, interpolée visuellement : le relief réel peut différer de celui du modèle, surtout en vallée et sur les crêtes. Les zones sans couleur ont moins de 1 cm de neige ou sont hors de l'emprise du modèle. Survoler la carte donne la valeur au point ; les ronds bleu foncé cerclés de blanc sont nos stations (valeur du modèle à la station).</div>
 </div>
 <script>
 const STATIONS = [
@@ -89,7 +89,7 @@ function colorAt(cm){
   document.getElementById('ticks').innerHTML = RAMP.map(([v]) => `<span>${v}${v===450?'+':''}</span>`).join('') + '<span style="margin-left:6px">cm</span>';
 })();
 
-const map = L.map('map', { zoomSnap: 0.25, minZoom: 5, maxZoom: 14 });
+const map = L.map('map', { zoomSnap: 0.25, minZoom: 6, maxZoom: 14 });
 L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
   attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · ICON-CH1 MétéoSuisse via Open-Meteo', maxZoom: 17
 }).addTo(map);
@@ -109,7 +109,7 @@ function frameCanvas(fr){
   });
   g.putImageData(img, 0, 0);
   // agrandissement lissé (interpolation bilinéaire du navigateur)
-  const K = 16, big = document.createElement('canvas');
+  const K = Math.max(6, Math.round(1000 / nlon)), big = document.createElement('canvas');
   big.width = nlon * K; big.height = nlat * K;
   const bg = big.getContext('2d'); bg.imageSmoothingEnabled = true; bg.imageSmoothingQuality = 'high';
   bg.drawImage(small, 0, 0, big.width, big.height);
