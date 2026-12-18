@@ -959,17 +959,17 @@
   ],
   "day_offset_profile": {
     "0": -5.81,
-    "1": -5.66,
-    "2": -5.13,
-    "3": -5.8,
-    "4": -5.9,
-    "5": -5.03,
-    "6": -3.36,
-    "7": -2.37,
+    "1": -5.6,
+    "2": -5.31,
+    "3": -5.71,
+    "4": -5.75,
+    "5": -4.91,
+    "6": -3.46,
+    "7": -2.32,
     "8": -1.06
   },
   "day_alpha": 0.25,
-  "last_processed_day": "2026-12-17",
+  "last_processed_day": "2026-12-18",
   "last_day_error_c": null,
   "last_day_samples": 0,
   "day_history": [
@@ -1693,6 +1693,10 @@
     {
       "day": "2026-12-17",
       "buckets_learned": []
+    },
+    {
+      "day": "2026-12-18",
+      "buckets_learned": []
     }
   ],
   "last_night_verif": {
@@ -1701,12 +1705,7 @@
     "observed_tn_c": 0.0,
     "diff_c": -0.3
   },
-  "last_day_verif": {
-    "day": "2026-12-17",
-    "forecast_tx_c": 3.4,
-    "observed_tx_c": 4.2,
-    "diff_c": -0.8
-  },
+  "last_day_verif": null,
   "cond_log": {
     "columns": [
       "bucket",
