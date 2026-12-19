@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Neige au sol — ICON-CH1</title>
+<title>Neige au sol Haute-Savoie</title>
 <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
 <style>
@@ -18,7 +18,7 @@
   .bar button{background:var(--card2);color:var(--text);border:1px solid var(--line);border-radius:10px;padding:7px 14px;font-weight:600;cursor:pointer;}
   .bar button.active{background:var(--accent);color:#0b1220;border-color:var(--accent);}
   #map{height:680px;border-radius:14px;background:#16305c;}
-  #map .leaflet-tile-pane{filter:grayscale(.85) brightness(.78) contrast(.95);}
+  #map.plan .leaflet-tile-pane{filter:grayscale(.85) brightness(.78) contrast(.95);}
   .legend{background:var(--card);border-radius:12px;padding:10px 14px;margin-top:12px;}
   .legend .grad{height:16px;border-radius:8px;border:1px solid rgba(255,255,255,.35);}
   .legend .ticks{display:flex;justify-content:space-between;font-size:.72rem;color:var(--muted);margin-top:4px;}
@@ -34,16 +34,17 @@
 <body>
 <div class="wrap">
   <a class="back" href="index.html">← Retour aux prévisions</a>
-  <h1>❄️ Hauteur de neige au sol — ICON-CH1</h1>
+  <h1>❄️ Neige au sol — Haute-Savoie (maille 1 km)</h1>
   <div class="sub" id="sub">Chargement…</div>
   <div class="bar" id="frames"></div>
+  <div class="bar" id="bases"></div>
   <div id="error"></div>
   <div class="mapbox"><div id="map"></div><div class="probe" id="probe" style="display:none"></div></div>
   <div class="legend">
     <div class="grad" id="grad"></div>
     <div class="ticks" id="ticks"></div>
   </div>
-  <div class="note">Hauteur de neige modélisée par ICON-CH1 (MétéoSuisse, ~1 km), en cm, sur une grille d'environ 5 km, interpolée visuellement : le relief réel peut différer de celui du modèle, surtout en vallée et sur les crêtes. Les zones sans couleur ont moins de 1 cm de neige ou sont hors de l'emprise du modèle. Survoler la carte donne la valeur au point ; les ronds bleu foncé cerclés de blanc sont nos stations (valeur du modèle à la station).</div>
+  <div class="note">Hauteur de neige d'ICON-CH1 (MétéoSuisse), en cm, affinée à 1 km : le modèle est lu sur une grille d'environ 2 km, puis la neige est recalculée sur chaque maille de 1 km d'après son altitude réelle (modèle numérique de terrain) et le gradient neige/altitude des points voisins. C'est une estimation : elle ne tient pas compte de l'exposition, du vent ni des avalanches. Les zones sans couleur ont moins de 1 cm de neige. Survoler la carte donne la valeur et l'altitude du point ; les ronds bleu foncé cerclés de blanc sont nos stations (valeur estimée à la station).</div>
 </div>
 <script>
 const STATIONS = [
@@ -89,10 +90,23 @@ function colorAt(cm){
   document.getElementById('ticks').innerHTML = RAMP.map(([v]) => `<span>${v}${v===450?'+':''}</span>`).join('') + '<span style="margin-left:6px">cm</span>';
 })();
 
-const map = L.map('map', { zoomSnap: 0.25, minZoom: 6, maxZoom: 14 });
-L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
-  attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · ICON-CH1 MétéoSuisse via Open-Meteo', maxZoom: 17
-}).addTo(map);
+const map = L.map('map', { zoomSnap: 0.25, minZoom: 8, maxZoom: 14 });
+const BASES = {
+  'Relief': L.tileLayer('https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png', { maxZoom: 15, attribution: '&copy; OpenStreetMap, SRTM · <a href="https://opentopomap.org">OpenTopoMap</a> · ICON-CH1 MétéoSuisse via Open-Meteo' }),
+  'Plan': L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', { maxZoom: 17, attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> · ICON-CH1 MétéoSuisse via Open-Meteo' })
+};
+let baseName = null;
+function setBase(n){
+  if (baseName) map.removeLayer(BASES[baseName]);
+  baseName = n; BASES[n].addTo(map);
+  document.getElementById('map').classList.toggle('plan', n === 'Plan');
+  [...document.getElementById('bases').children].forEach(b => b.className = b.textContent === n ? 'active' : '');
+}
+Object.keys(BASES).forEach(n => {
+  const b = document.createElement('button'); b.textContent = n; b.onclick = () => setBase(n);
+  document.getElementById('bases').appendChild(b);
+});
+setBase('Relief');
 map.createPane('snow'); map.getPane('snow').style.zIndex = 350;
 map.createPane('mk'); map.getPane('mk').style.zIndex = 650;
 
@@ -122,7 +136,7 @@ function showFrame(i){
   const { lat_north, lon_west, dlat, dlon, nlat, nlon } = GRID;
   const bounds = [[lat_north - (nlat-1)*dlat - dlat/2, lon_west - dlon/2], [lat_north + dlat/2, lon_west + (nlon-1)*dlon + dlon/2]];
   if (overlay) map.removeLayer(overlay);
-  overlay = L.imageOverlay(frameCanvas(fr).toDataURL('image/png'), bounds, { pane: 'snow', opacity: 0.92, interactive: false }).addTo(map);
+  overlay = L.imageOverlay(frameCanvas(fr).toDataURL('image/png'), bounds, { pane: 'snow', opacity: 0.8, interactive: false }).addTo(map);
   [...document.getElementById('frames').children].forEach((b, k) => b.className = k === i ? 'active' : '');
   const t = new Date(fr.time);
   document.getElementById('sub').textContent = 'Valable ' + t.toLocaleString('fr-FR', { weekday:'long', day:'numeric', month:'long', hour:'2-digit', minute:'2-digit' })
@@ -130,6 +144,7 @@ function showFrame(i){
   stationLayers.forEach(l => map.removeLayer(l)); stationLayers = [];
   stationInfo.forEach(s => {
     const v = valueAt(s.lat, s.lon, fr);
+    if (v === null) return;   // station hors Haute-Savoie
     const txt = v === null ? 'n/a' : v + ' cm';
     const m = L.circleMarker([s.lat, s.lon], { pane: 'mk', radius: 6, color: '#fff', weight: 2, fillColor: '#0b1f4a', fillOpacity: 1 }).addTo(map);
     m.bindTooltip(`${s.name}<br>${txt}`, { className: 'snow-tip', direction: 'top', offset: [0, -6] });
@@ -137,6 +152,14 @@ function showFrame(i){
   });
 }
 
+function elevAt(lat, lon){
+  if (!GRID.elev_m) return null;
+  const { lat_north, lon_west, dlat, dlon, nlat, nlon } = GRID;
+  const r = Math.round((lat_north - lat) / dlat), c = Math.round((lon - lon_west) / dlon);
+  if (r < 0 || c < 0 || r >= nlat || c >= nlon) return null;
+  const z = GRID.elev_m[r * nlon + c];
+  return z < 0 ? null : z;
+}
 function valueAt(lat, lon, fr){
   const { lat_north, lon_west, dlat, dlon, nlat, nlon } = GRID;
   const r = Math.round((lat_north - lat) / dlat), c = Math.round((lon - lon_west) / dlon);
@@ -148,9 +171,10 @@ function valueAt(lat, lon, fr){
 map.on('mousemove', e => {
   if (!GRID) return;
   const v = valueAt(e.latlng.lat, e.latlng.lng, GRID.frames[frameIdx]);
+  const z = elevAt(e.latlng.lat, e.latlng.lng);
   const p = document.getElementById('probe');
   p.style.display = 'block';
-  p.innerHTML = (v === null ? 'hors modèle' : v + ' cm') + `<small>${e.latlng.lat.toFixed(2)}°N ${e.latlng.lng.toFixed(2)}°E</small>`;
+  p.innerHTML = (v === null ? 'hors département' : v + ' cm') + `<small>${z !== null ? z + ' m · ' : ''}${e.latlng.lat.toFixed(3)}°N ${e.latlng.lng.toFixed(3)}°E</small>`;
 });
 map.on('mouseout', () => { document.getElementById('probe').style.display = 'none'; });
 
@@ -162,11 +186,15 @@ async function init(){
   } catch (e) {
     document.getElementById('error').innerHTML = '<div class="err">' + e.message + '</div>';
     document.getElementById('sub').textContent = '';
-    map.setView([46.2, 7.5], 6);
+    map.setView([46.05, 6.45], 9);
     return;
   }
   const { lat_north, lon_west, dlat, dlon, nlat, nlon } = GRID;
   map.fitBounds([[lat_north - (nlat-1)*dlat, lon_west], [lat_north, lon_west + (nlon-1)*dlon]]);
+  try {
+    const pr = await fetch('data/ha_polygon.json');
+    if (pr.ok) L.geoJSON(await pr.json(), { pane: 'mk', interactive: false, style: { color: '#ffffff', weight: 2, fill: false, opacity: .9 } }).addTo(map);
+  } catch (e) {}
   const bar = document.getElementById('frames');
   GRID.frames.forEach((f, k) => {
     const b = document.createElement('button');
