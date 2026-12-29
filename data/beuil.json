@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T13:04:25.777498+01:00",
+  "generated_at": "2026-12-29T20:51:28.197068+01:00",
   "run_time": "2026-12-27T00:00:00+01:00",
   "location": {
     "name": "Beuil - Cumba Clava",
@@ -12,7 +12,7 @@
     "end": "2027-01-02T17:00:00+01:00"
   },
   "correction": {
-    "current_offset_c": null,
+    "current_offset_c": -10.78,
     "offset_profile": {
       "0": -4.65,
       "1": -5.13,
@@ -46,20 +46,20 @@
   },
   "day_correction": {
     "offset_profile": {
-      "0": -10.75,
-      "1": -8.69,
-      "2": -7.04,
-      "3": -5.05,
-      "4": -4.15,
-      "5": -3.27,
-      "6": -2.63,
+      "0": -11.94,
+      "1": -10.1,
+      "2": -8.1,
+      "3": -5.37,
+      "4": -3.47,
+      "5": -2.77,
+      "6": -2.23,
       "7": -1.13,
-      "8": 0.12,
+      "8": 0.1,
       "9": 1.23
     },
     "alpha": 0.25,
-    "last_day_error_c": -6.4,
-    "last_day_samples": 6
+    "last_day_error_c": -7.26,
+    "last_day_samples": 7
   },
   "snow": {
     "show": true,
@@ -77,403 +77,19 @@
       "diff_c": 0.9
     },
     "day": {
-      "day": "2026-12-28",
-      "forecast_tx_c": 8.6,
-      "observed_tx_c": 7.0,
-      "diff_c": 1.6
+      "day": "2026-12-29",
+      "forecast_tx_c": 5.4,
+      "observed_tx_c": 9.5,
+      "diff_c": -4.1
     }
   },
   "live": {
     "available": true,
     "latest": {
-      "time": "2026-12-29T13:01:37+01:00",
-      "temp_c": 4.4
+      "time": "2026-12-29T19:11:37+01:00",
+      "temp_c": -7.2
     },
     "recent": [
-      {
-        "time": "2026-12-27T13:06:37+01:00",
-        "temp_c": 10.1
-      },
-      {
-        "time": "2026-12-27T13:11:37+01:00",
-        "temp_c": 10.3
-      },
-      {
-        "time": "2026-12-27T13:16:37+01:00",
-        "temp_c": 10.1
-      },
-      {
-        "time": "2026-12-27T13:21:37+01:00",
-        "temp_c": 10.2
-      },
-      {
-        "time": "2026-12-27T13:26:37+01:00",
-        "temp_c": 10.1
-      },
-      {
-        "time": "2026-12-27T13:31:37+01:00",
-        "temp_c": 9.9
-      },
-      {
-        "time": "2026-12-27T13:36:37+01:00",
-        "temp_c": 9.6
-      },
-      {
-        "time": "2026-12-27T13:41:37+01:00",
-        "temp_c": 9.7
-      },
-      {
-        "time": "2026-12-27T13:46:37+01:00",
-        "temp_c": 10.0
-      },
-      {
-        "time": "2026-12-27T13:51:37+01:00",
-        "temp_c": 10.0
-      },
-      {
-        "time": "2026-12-27T13:56:37+01:00",
-        "temp_c": 9.4
-      },
-      {
-        "time": "2026-12-27T14:01:37+01:00",
-        "temp_c": 8.8
-      },
-      {
-        "time": "2026-12-27T14:06:37+01:00",
-        "temp_c": 9.3
-      },
-      {
-        "time": "2026-12-27T14:11:37+01:00",
-        "temp_c": 9.7
-      },
-      {
-        "time": "2026-12-27T14:16:37+01:00",
-        "temp_c": 9.7
-      },
-      {
-        "time": "2026-12-27T14:21:37+01:00",
-        "temp_c": 9.9
-      },
-      {
-        "time": "2026-12-27T14:26:37+01:00",
-        "temp_c": 9.7
-      },
-      {
-        "time": "2026-12-27T14:31:37+01:00",
-        "temp_c": 9.8
-      },
-      {
-        "time": "2026-12-27T14:36:37+01:00",
-        "temp_c": 9.8
-      },
-      {
-        "time": "2026-12-27T14:41:37+01:00",
-        "temp_c": 9.7
-      },
-      {
-        "time": "2026-12-27T14:46:37+01:00",
-        "temp_c": 9.8
-      },
-      {
-        "time": "2026-12-27T14:51:37+01:00",
-        "temp_c": 9.6
-      },
-      {
-        "time": "2026-12-27T14:52:20+01:00",
-        "temp_c": 10.1
-      },
-      {
-        "time": "2026-12-27T14:56:37+01:00",
-        "temp_c": 9.0
-      },
-      {
-        "time": "2026-12-27T15:01:37+01:00",
-        "temp_c": 9.0
-      },
-      {
-        "time": "2026-12-27T15:06:37+01:00",
-        "temp_c": 8.9
-      },
-      {
-        "time": "2026-12-27T15:11:37+01:00",
-        "temp_c": 9.5
-      },
-      {
-        "time": "2026-12-27T15:16:37+01:00",
-        "temp_c": 9.5
-      },
-      {
-        "time": "2026-12-27T15:21:37+01:00",
-        "temp_c": 9.0
-      },
-      {
-        "time": "2026-12-27T15:26:37+01:00",
-        "temp_c": 8.1
-      },
-      {
-        "time": "2026-12-27T15:31:37+01:00",
-        "temp_c": 8.0
-      },
-      {
-        "time": "2026-12-27T15:36:37+01:00",
-        "temp_c": 7.7
-      },
-      {
-        "time": "2026-12-27T15:41:37+01:00",
-        "temp_c": 6.7
-      },
-      {
-        "time": "2026-12-27T15:46:37+01:00",
-        "temp_c": 7.9
-      },
-      {
-        "time": "2026-12-27T15:51:37+01:00",
-        "temp_c": 7.1
-      },
-      {
-        "time": "2026-12-27T15:56:37+01:00",
-        "temp_c": 7.1
-      },
-      {
-        "time": "2026-12-27T16:01:37+01:00",
-        "temp_c": 7.3
-      },
-      {
-        "time": "2026-12-27T16:06:37+01:00",
-        "temp_c": 6.8
-      },
-      {
-        "time": "2026-12-27T16:11:37+01:00",
-        "temp_c": 5.7
-      },
-      {
-        "time": "2026-12-27T16:16:37+01:00",
-        "temp_c": 5.3
-      },
-      {
-        "time": "2026-12-27T16:21:37+01:00",
-        "temp_c": 5.1
-      },
-      {
-        "time": "2026-12-27T16:26:37+01:00",
-        "temp_c": 5.2
-      },
-      {
-        "time": "2026-12-27T16:31:37+01:00",
-        "temp_c": 4.3
-      },
-      {
-        "time": "2026-12-27T16:36:37+01:00",
-        "temp_c": 4.5
-      },
-      {
-        "time": "2026-12-27T16:41:37+01:00",
-        "temp_c": 4.2
-      },
-      {
-        "time": "2026-12-27T16:46:37+01:00",
-        "temp_c": 4.1
-      },
-      {
-        "time": "2026-12-27T16:51:37+01:00",
-        "temp_c": 4.4
-      },
-      {
-        "time": "2026-12-27T16:52:20+01:00",
-        "temp_c": 9.5
-      },
-      {
-        "time": "2026-12-27T16:56:37+01:00",
-        "temp_c": 4.5
-      },
-      {
-        "time": "2026-12-27T17:01:37+01:00",
-        "temp_c": 4.2
-      },
-      {
-        "time": "2026-12-27T17:06:37+01:00",
-        "temp_c": 3.4
-      },
-      {
-        "time": "2026-12-27T17:11:37+01:00",
-        "temp_c": 3.4
-      },
-      {
-        "time": "2026-12-27T17:16:37+01:00",
-        "temp_c": 3.2
-      },
-      {
-        "time": "2026-12-27T17:21:37+01:00",
-        "temp_c": 2.7
-      },
-      {
-        "time": "2026-12-27T17:26:37+01:00",
-        "temp_c": 4.3
-      },
-      {
-        "time": "2026-12-27T17:31:37+01:00",
-        "temp_c": 4.0
-      },
-      {
-        "time": "2026-12-27T17:36:37+01:00",
-        "temp_c": 3.3
-      },
-      {
-        "time": "2026-12-27T17:41:37+01:00",
-        "temp_c": 3.4
-      },
-      {
-        "time": "2026-12-27T17:46:37+01:00",
-        "temp_c": 2.8
-      },
-      {
-        "time": "2026-12-27T17:51:37+01:00",
-        "temp_c": 3.5
-      },
-      {
-        "time": "2026-12-27T17:56:37+01:00",
-        "temp_c": 3.5
-      },
-      {
-        "time": "2026-12-27T18:01:37+01:00",
-        "temp_c": 3.1
-      },
-      {
-        "time": "2026-12-27T18:06:37+01:00",
-        "temp_c": 2.4
-      },
-      {
-        "time": "2026-12-27T18:11:37+01:00",
-        "temp_c": 2.5
-      },
-      {
-        "time": "2026-12-27T18:16:37+01:00",
-        "temp_c": 2.4
-      },
-      {
-        "time": "2026-12-27T18:21:37+01:00",
-        "temp_c": 2.2
-      },
-      {
-        "time": "2026-12-27T18:26:37+01:00",
-        "temp_c": 1.7
-      },
-      {
-        "time": "2026-12-27T18:31:37+01:00",
-        "temp_c": 1.4
-      },
-      {
-        "time": "2026-12-27T18:36:37+01:00",
-        "temp_c": 1.2
-      },
-      {
-        "time": "2026-12-27T18:41:37+01:00",
-        "temp_c": 0.8
-      },
-      {
-        "time": "2026-12-27T18:46:37+01:00",
-        "temp_c": 0.6
-      },
-      {
-        "time": "2026-12-27T18:51:37+01:00",
-        "temp_c": 0.6
-      },
-      {
-        "time": "2026-12-27T18:52:19+01:00",
-        "temp_c": 3.2
-      },
-      {
-        "time": "2026-12-27T18:56:37+01:00",
-        "temp_c": 0.8
-      },
-      {
-        "time": "2026-12-27T19:01:37+01:00",
-        "temp_c": 0.6
-      },
-      {
-        "time": "2026-12-27T19:06:37+01:00",
-        "temp_c": 0.0
-      },
-      {
-        "time": "2026-12-27T19:11:37+01:00",
-        "temp_c": 0.4
-      },
-      {
-        "time": "2026-12-27T19:16:37+01:00",
-        "temp_c": 0.3
-      },
-      {
-        "time": "2026-12-27T19:21:37+01:00",
-        "temp_c": 0.0
-      },
-      {
-        "time": "2026-12-27T19:26:37+01:00",
-        "temp_c": -0.1
-      },
-      {
-        "time": "2026-12-27T19:31:37+01:00",
-        "temp_c": -0.3
-      },
-      {
-        "time": "2026-12-27T19:36:37+01:00",
-        "temp_c": -0.8
-      },
-      {
-        "time": "2026-12-27T19:41:37+01:00",
-        "temp_c": -0.5
-      },
-      {
-        "time": "2026-12-27T19:46:37+01:00",
-        "temp_c": -0.7
-      },
-      {
-        "time": "2026-12-27T19:51:37+01:00",
-        "temp_c": -1.3
-      },
-      {
-        "time": "2026-12-27T19:56:37+01:00",
-        "temp_c": -1.2
-      },
-      {
-        "time": "2026-12-27T20:01:37+01:00",
-        "temp_c": -1.4
-      },
-      {
-        "time": "2026-12-27T20:06:37+01:00",
-        "temp_c": -0.9
-      },
-      {
-        "time": "2026-12-27T20:11:37+01:00",
-        "temp_c": -0.9
-      },
-      {
-        "time": "2026-12-27T20:16:37+01:00",
-        "temp_c": -0.8
-      },
-      {
-        "time": "2026-12-27T20:21:37+01:00",
-        "temp_c": -1.8
-      },
-      {
-        "time": "2026-12-27T20:26:37+01:00",
-        "temp_c": -2.1
-      },
-      {
-        "time": "2026-12-27T20:31:37+01:00",
-        "temp_c": -2.2
-      },
-      {
-        "time": "2026-12-27T20:36:37+01:00",
-        "temp_c": -2.3
-      },
-      {
-        "time": "2026-12-27T20:41:37+01:00",
-        "temp_c": -2.9
-      },
-      {
-        "time": "2026-12-27T20:46:37+01:00",
-        "temp_c": -2.9
-      },
       {
         "time": "2026-12-27T20:51:37+01:00",
         "temp_c": -2.8
@@ -2189,27 +1805,335 @@
       {
         "time": "2026-12-29T13:01:37+01:00",
         "temp_c": 4.4
+      },
+      {
+        "time": "2026-12-29T13:06:37+01:00",
+        "temp_c": 4.2
+      },
+      {
+        "time": "2026-12-29T13:11:37+01:00",
+        "temp_c": 4.3
+      },
+      {
+        "time": "2026-12-29T13:16:37+01:00",
+        "temp_c": 4.6
+      },
+      {
+        "time": "2026-12-29T13:21:37+01:00",
+        "temp_c": 6.1
+      },
+      {
+        "time": "2026-12-29T13:26:37+01:00",
+        "temp_c": 8.2
+      },
+      {
+        "time": "2026-12-29T13:31:37+01:00",
+        "temp_c": 9.0
+      },
+      {
+        "time": "2026-12-29T13:36:37+01:00",
+        "temp_c": 9.3
+      },
+      {
+        "time": "2026-12-29T13:41:37+01:00",
+        "temp_c": 9.4
+      },
+      {
+        "time": "2026-12-29T13:46:37+01:00",
+        "temp_c": 9.5
+      },
+      {
+        "time": "2026-12-29T13:51:37+01:00",
+        "temp_c": 8.8
+      },
+      {
+        "time": "2026-12-29T13:56:37+01:00",
+        "temp_c": 8.5
+      },
+      {
+        "time": "2026-12-29T14:01:37+01:00",
+        "temp_c": 9.0
+      },
+      {
+        "time": "2026-12-29T14:06:37+01:00",
+        "temp_c": 9.0
+      },
+      {
+        "time": "2026-12-29T14:11:37+01:00",
+        "temp_c": 8.9
+      },
+      {
+        "time": "2026-12-29T14:16:37+01:00",
+        "temp_c": 8.7
+      },
+      {
+        "time": "2026-12-29T14:21:37+01:00",
+        "temp_c": 8.6
+      },
+      {
+        "time": "2026-12-29T14:26:37+01:00",
+        "temp_c": 8.6
+      },
+      {
+        "time": "2026-12-29T14:31:37+01:00",
+        "temp_c": 8.4
+      },
+      {
+        "time": "2026-12-29T14:36:37+01:00",
+        "temp_c": 8.2
+      },
+      {
+        "time": "2026-12-29T14:41:37+01:00",
+        "temp_c": 7.8
+      },
+      {
+        "time": "2026-12-29T14:46:37+01:00",
+        "temp_c": 7.8
+      },
+      {
+        "time": "2026-12-29T14:51:37+01:00",
+        "temp_c": 7.0
+      },
+      {
+        "time": "2026-12-29T14:52:28+01:00",
+        "temp_c": 4.6
+      },
+      {
+        "time": "2026-12-29T14:56:37+01:00",
+        "temp_c": 7.1
+      },
+      {
+        "time": "2026-12-29T15:01:37+01:00",
+        "temp_c": 7.5
+      },
+      {
+        "time": "2026-12-29T15:06:37+01:00",
+        "temp_c": 7.7
+      },
+      {
+        "time": "2026-12-29T15:11:37+01:00",
+        "temp_c": 6.2
+      },
+      {
+        "time": "2026-12-29T15:16:37+01:00",
+        "temp_c": 6.5
+      },
+      {
+        "time": "2026-12-29T15:21:37+01:00",
+        "temp_c": 6.5
+      },
+      {
+        "time": "2026-12-29T15:26:37+01:00",
+        "temp_c": 5.9
+      },
+      {
+        "time": "2026-12-29T15:31:37+01:00",
+        "temp_c": 5.9
+      },
+      {
+        "time": "2026-12-29T15:36:37+01:00",
+        "temp_c": 6.8
+      },
+      {
+        "time": "2026-12-29T15:41:37+01:00",
+        "temp_c": 6.5
+      },
+      {
+        "time": "2026-12-29T15:46:37+01:00",
+        "temp_c": 6.6
+      },
+      {
+        "time": "2026-12-29T15:51:37+01:00",
+        "temp_c": 6.6
+      },
+      {
+        "time": "2026-12-29T15:56:37+01:00",
+        "temp_c": 6.3
+      },
+      {
+        "time": "2026-12-29T16:01:37+01:00",
+        "temp_c": 6.3
+      },
+      {
+        "time": "2026-12-29T16:06:37+01:00",
+        "temp_c": 5.8
+      },
+      {
+        "time": "2026-12-29T16:11:37+01:00",
+        "temp_c": 5.1
+      },
+      {
+        "time": "2026-12-29T16:16:37+01:00",
+        "temp_c": 4.4
+      },
+      {
+        "time": "2026-12-29T16:21:37+01:00",
+        "temp_c": 3.7
+      },
+      {
+        "time": "2026-12-29T16:26:37+01:00",
+        "temp_c": 3.8
+      },
+      {
+        "time": "2026-12-29T16:31:37+01:00",
+        "temp_c": 3.5
+      },
+      {
+        "time": "2026-12-29T16:36:37+01:00",
+        "temp_c": 2.7
+      },
+      {
+        "time": "2026-12-29T16:41:37+01:00",
+        "temp_c": 2.3
+      },
+      {
+        "time": "2026-12-29T16:46:37+01:00",
+        "temp_c": 2.7
+      },
+      {
+        "time": "2026-12-29T16:51:37+01:00",
+        "temp_c": 1.7
+      },
+      {
+        "time": "2026-12-29T16:52:08+01:00",
+        "temp_c": 6.5
+      },
+      {
+        "time": "2026-12-29T16:56:37+01:00",
+        "temp_c": 1.1
+      },
+      {
+        "time": "2026-12-29T17:01:37+01:00",
+        "temp_c": 0.4
+      },
+      {
+        "time": "2026-12-29T17:06:37+01:00",
+        "temp_c": 0.2
+      },
+      {
+        "time": "2026-12-29T17:11:37+01:00",
+        "temp_c": -0.3
+      },
+      {
+        "time": "2026-12-29T17:16:37+01:00",
+        "temp_c": -1.0
+      },
+      {
+        "time": "2026-12-29T17:21:37+01:00",
+        "temp_c": -1.5
+      },
+      {
+        "time": "2026-12-29T17:26:37+01:00",
+        "temp_c": -2.0
+      },
+      {
+        "time": "2026-12-29T17:31:37+01:00",
+        "temp_c": -2.6
+      },
+      {
+        "time": "2026-12-29T17:36:37+01:00",
+        "temp_c": -2.7
+      },
+      {
+        "time": "2026-12-29T17:41:37+01:00",
+        "temp_c": -2.5
+      },
+      {
+        "time": "2026-12-29T17:46:37+01:00",
+        "temp_c": -2.5
+      },
+      {
+        "time": "2026-12-29T17:51:37+01:00",
+        "temp_c": -2.9
+      },
+      {
+        "time": "2026-12-29T17:56:37+01:00",
+        "temp_c": -3.4
+      },
+      {
+        "time": "2026-12-29T18:01:37+01:00",
+        "temp_c": -3.9
+      },
+      {
+        "time": "2026-12-29T18:06:37+01:00",
+        "temp_c": -4.5
+      },
+      {
+        "time": "2026-12-29T18:11:37+01:00",
+        "temp_c": -5.0
+      },
+      {
+        "time": "2026-12-29T18:16:37+01:00",
+        "temp_c": -5.4
+      },
+      {
+        "time": "2026-12-29T18:21:37+01:00",
+        "temp_c": -5.7
+      },
+      {
+        "time": "2026-12-29T18:26:37+01:00",
+        "temp_c": -6.0
+      },
+      {
+        "time": "2026-12-29T18:31:37+01:00",
+        "temp_c": -5.9
+      },
+      {
+        "time": "2026-12-29T18:36:37+01:00",
+        "temp_c": -6.1
+      },
+      {
+        "time": "2026-12-29T18:41:37+01:00",
+        "temp_c": -6.4
+      },
+      {
+        "time": "2026-12-29T18:46:37+01:00",
+        "temp_c": -6.5
+      },
+      {
+        "time": "2026-12-29T18:51:37+01:00",
+        "temp_c": -6.7
+      },
+      {
+        "time": "2026-12-29T18:52:07+01:00",
+        "temp_c": -1.0
+      },
+      {
+        "time": "2026-12-29T18:56:37+01:00",
+        "temp_c": -6.9
+      },
+      {
+        "time": "2026-12-29T19:01:37+01:00",
+        "temp_c": -7.0
+      },
+      {
+        "time": "2026-12-29T19:06:37+01:00",
+        "temp_c": -7.2
+      },
+      {
+        "time": "2026-12-29T19:11:37+01:00",
+        "temp_c": -7.2
       }
     ]
   },
   "hours": [
     {
       "time": "2026-12-29T18:00:00+01:00",
-      "temp_raw": 2.6,
-      "temp_corrected": -4.2,
+      "temp_raw": 3.2,
+      "temp_corrected": -4.7,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -6.76,
+      "correction_offset_c": -7.86,
       "clarity": 1.0,
-      "wind_speed": 5.4,
-      "wind_gusts": 8.3,
-      "wind_dir": 307,
-      "cloud_cover": 4,
+      "wind_speed": 5.3,
+      "wind_gusts": 7.9,
+      "wind_dir": 298,
+      "cloud_cover": 3,
       "cloud_cover_low": 0,
       "cloud_cover_mid": 0,
-      "cloud_cover_high": 4,
-      "dew_point_c": -5.9,
-      "temp_850hpa_c": 6.0,
+      "cloud_cover_high": 3,
+      "dew_point_c": -9.8,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 0,
@@ -2220,21 +2144,21 @@
     },
     {
       "time": "2026-12-29T19:00:00+01:00",
-      "temp_raw": 2.2,
-      "temp_corrected": -5.6,
+      "temp_raw": 2.7,
+      "temp_corrected": -6.8,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -7.82,
+      "correction_offset_c": -9.48,
       "clarity": 1.0,
-      "wind_speed": 5.1,
-      "wind_gusts": 7.9,
-      "wind_dir": 309,
+      "wind_speed": 5.4,
+      "wind_gusts": 8.6,
+      "wind_dir": 307,
       "cloud_cover": 0,
       "cloud_cover_low": 0,
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
-      "dew_point_c": -6.1,
-      "temp_850hpa_c": 6.2,
+      "dew_point_c": -10.0,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 0,
@@ -2245,21 +2169,21 @@
     },
     {
       "time": "2026-12-29T20:00:00+01:00",
-      "temp_raw": 1.9,
-      "temp_corrected": -6.5,
+      "temp_raw": 2.7,
+      "temp_corrected": -8.1,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -8.38,
+      "correction_offset_c": -10.78,
       "clarity": 1.0,
-      "wind_speed": 4.6,
-      "wind_gusts": 7.2,
-      "wind_dir": 309,
+      "wind_speed": 4.0,
+      "wind_gusts": 7.6,
+      "wind_dir": 297,
       "cloud_cover": 0,
       "cloud_cover_low": 0,
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
-      "dew_point_c": -6.2,
-      "temp_850hpa_c": 6.0,
+      "dew_point_c": -9.3,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 0,
@@ -2270,21 +2194,21 @@
     },
     {
       "time": "2026-12-29T21:00:00+01:00",
-      "temp_raw": 1.6,
-      "temp_corrected": -7.8,
+      "temp_raw": 2.3,
+      "temp_corrected": -8.9,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -9.35,
+      "correction_offset_c": -11.17,
       "clarity": 1.0,
-      "wind_speed": 4.7,
-      "wind_gusts": 6.5,
-      "wind_dir": 302,
+      "wind_speed": 3.9,
+      "wind_gusts": 5.4,
+      "wind_dir": 292,
       "cloud_cover": 0,
       "cloud_cover_low": 0,
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
-      "dew_point_c": -6.3,
-      "temp_850hpa_c": 5.8,
+      "dew_point_c": -9.5,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 0,
@@ -2295,21 +2219,21 @@
     },
     {
       "time": "2026-12-29T22:00:00+01:00",
-      "temp_raw": 1.5,
-      "temp_corrected": -7.9,
+      "temp_raw": 2.1,
+      "temp_corrected": -9.4,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -9.36,
+      "correction_offset_c": -11.52,
       "clarity": 1.0,
-      "wind_speed": 4.6,
-      "wind_gusts": 6.5,
-      "wind_dir": 309,
+      "wind_speed": 3.8,
+      "wind_gusts": 5.0,
+      "wind_dir": 287,
       "cloud_cover": 0,
       "cloud_cover_low": 0,
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
-      "dew_point_c": -6.1,
-      "temp_850hpa_c": 5.7,
+      "dew_point_c": -9.7,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 0,
@@ -2320,21 +2244,21 @@
     },
     {
       "time": "2026-12-29T23:00:00+01:00",
-      "temp_raw": 1.2,
-      "temp_corrected": -8.6,
+      "temp_raw": 1.6,
+      "temp_corrected": -10.8,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -9.85,
+      "correction_offset_c": -12.37,
       "clarity": 1.0,
-      "wind_speed": 4.7,
+      "wind_speed": 4.8,
       "wind_gusts": 6.5,
-      "wind_dir": 302,
+      "wind_dir": 297,
       "cloud_cover": 0,
       "cloud_cover_low": 0,
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
-      "dew_point_c": -6.2,
-      "temp_850hpa_c": 5.4,
+      "dew_point_c": -9.6,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 0,
@@ -2345,21 +2269,21 @@
     },
     {
       "time": "2026-12-30T00:00:00+01:00",
-      "temp_raw": 0.9,
-      "temp_corrected": -10.1,
+      "temp_raw": 1.4,
+      "temp_corrected": -12.1,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -10.95,
+      "correction_offset_c": -13.52,
       "clarity": 1.0,
-      "wind_speed": 4.4,
-      "wind_gusts": 6.1,
-      "wind_dir": 305,
-      "cloud_cover": 16,
+      "wind_speed": 4.5,
+      "wind_gusts": 6.5,
+      "wind_dir": 299,
+      "cloud_cover": 0,
       "cloud_cover_low": 0,
       "cloud_cover_mid": 0,
-      "cloud_cover_high": 16,
-      "dew_point_c": -6.4,
-      "temp_850hpa_c": 5.2,
+      "cloud_cover_high": 0,
+      "dew_point_c": -9.4,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 0,
@@ -2370,46 +2294,46 @@
     },
     {
       "time": "2026-12-30T01:00:00+01:00",
-      "temp_raw": 0.6,
-      "temp_corrected": -10.4,
+      "temp_raw": 1.2,
+      "temp_corrected": -12.1,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -10.95,
+      "correction_offset_c": -13.25,
       "clarity": 1.0,
-      "wind_speed": 4.1,
-      "wind_gusts": 5.4,
-      "wind_dir": 308,
-      "cloud_cover": 76,
+      "wind_speed": 4.2,
+      "wind_gusts": 5.8,
+      "wind_dir": 301,
+      "cloud_cover": 0,
       "cloud_cover_low": 0,
       "cloud_cover_mid": 0,
-      "cloud_cover_high": 76,
-      "dew_point_c": -6.8,
-      "temp_850hpa_c": 5.2,
+      "cloud_cover_high": 0,
+      "dew_point_c": -9.4,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 0,
       "rain_eu_mm": 0.0,
       "snow_eu_cm": 0.0,
-      "picto": "voile",
+      "picto": "clair",
       "is_day": false
     },
     {
       "time": "2026-12-30T02:00:00+01:00",
-      "temp_raw": 0.5,
-      "temp_corrected": -8.5,
+      "temp_raw": 1.2,
+      "temp_corrected": -9.6,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -8.98,
+      "correction_offset_c": -10.77,
       "clarity": 0.81,
-      "wind_speed": 4.6,
-      "wind_gusts": 6.1,
-      "wind_dir": 321,
+      "wind_speed": 4.8,
+      "wind_gusts": 6.8,
+      "wind_dir": 318,
       "cloud_cover": 0,
       "cloud_cover_low": 0,
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
-      "dew_point_c": -7.0,
-      "temp_850hpa_c": 5.1,
+      "dew_point_c": -9.3,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 0,
@@ -2420,71 +2344,71 @@
     },
     {
       "time": "2026-12-30T03:00:00+01:00",
-      "temp_raw": 0.8,
-      "temp_corrected": -4.6,
+      "temp_raw": 1.0,
+      "temp_corrected": -5.9,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -5.36,
-      "clarity": 0.44,
-      "wind_speed": 3.6,
-      "wind_gusts": 6.1,
-      "wind_dir": 323,
-      "cloud_cover": 88,
+      "correction_offset_c": -6.91,
+      "clarity": 0.51,
+      "wind_speed": 3.4,
+      "wind_gusts": 6.5,
+      "wind_dir": 302,
+      "cloud_cover": 75,
       "cloud_cover_low": 0,
-      "cloud_cover_mid": 77,
-      "cloud_cover_high": 84,
-      "dew_point_c": -7.7,
-      "temp_850hpa_c": 4.9,
+      "cloud_cover_mid": 59,
+      "cloud_cover_high": 67,
+      "dew_point_c": -9.3,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 0,
       "rain_eu_mm": 0.0,
       "snow_eu_cm": 0.0,
-      "picto": "couvert",
+      "picto": "tres-nuageux",
       "is_day": false
     },
     {
       "time": "2026-12-30T04:00:00+01:00",
-      "temp_raw": 0.8,
-      "temp_corrected": -2.4,
+      "temp_raw": 0.7,
+      "temp_corrected": -4.9,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -3.19,
-      "clarity": 0.25,
-      "wind_speed": 3.1,
-      "wind_gusts": 4.3,
-      "wind_dir": 306,
-      "cloud_cover": 100,
+      "correction_offset_c": -5.58,
+      "clarity": 0.39,
+      "wind_speed": 2.6,
+      "wind_gusts": 4.0,
+      "wind_dir": 286,
+      "cloud_cover": 75,
       "cloud_cover_low": 0,
-      "cloud_cover_mid": 87,
-      "cloud_cover_high": 100,
-      "dew_point_c": -8.3,
-      "temp_850hpa_c": 4.7,
+      "cloud_cover_mid": 26,
+      "cloud_cover_high": 59,
+      "dew_point_c": -9.9,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 0,
       "rain_eu_mm": 0.0,
       "snow_eu_cm": 0.0,
-      "picto": "couvert",
+      "picto": "voile",
       "is_day": false
     },
     {
       "time": "2026-12-30T05:00:00+01:00",
-      "temp_raw": 0.9,
-      "temp_corrected": -2.3,
+      "temp_raw": 1.1,
+      "temp_corrected": -3.7,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -3.24,
-      "clarity": 0.25,
-      "wind_speed": 3.7,
-      "wind_gusts": 4.0,
-      "wind_dir": 299,
-      "cloud_cover": 81,
+      "correction_offset_c": -4.78,
+      "clarity": 0.32,
+      "wind_speed": 4.6,
+      "wind_gusts": 5.8,
+      "wind_dir": 309,
+      "cloud_cover": 100,
       "cloud_cover_low": 0,
       "cloud_cover_mid": 79,
-      "cloud_cover_high": 72,
-      "dew_point_c": -8.9,
-      "temp_850hpa_c": 4.0,
+      "cloud_cover_high": 100,
+      "dew_point_c": -10.9,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 0,
@@ -2495,21 +2419,21 @@
     },
     {
       "time": "2026-12-30T06:00:00+01:00",
-      "temp_raw": 1.1,
-      "temp_corrected": -4.5,
+      "temp_raw": 1.3,
+      "temp_corrected": -4.8,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -5.62,
+      "correction_offset_c": -6.06,
       "clarity": 0.44,
-      "wind_speed": 4.1,
-      "wind_gusts": 5.4,
-      "wind_dir": 308,
-      "cloud_cover": 60,
+      "wind_speed": 4.8,
+      "wind_gusts": 6.8,
+      "wind_dir": 312,
+      "cloud_cover": 66,
       "cloud_cover_low": 0,
-      "cloud_cover_mid": 62,
-      "cloud_cover_high": 19,
-      "dew_point_c": -8.8,
-      "temp_850hpa_c": 2.8,
+      "cloud_cover_mid": 66,
+      "cloud_cover_high": 1,
+      "dew_point_c": -10.0,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 0,
@@ -2520,21 +2444,21 @@
     },
     {
       "time": "2026-12-30T07:00:00+01:00",
-      "temp_raw": 0.2,
+      "temp_raw": 0.6,
       "temp_corrected": -8.8,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -9.05,
-      "clarity": 0.81,
-      "wind_speed": 4.9,
-      "wind_gusts": 6.5,
-      "wind_dir": 306,
-      "cloud_cover": 0,
+      "correction_offset_c": -9.44,
+      "clarity": 0.74,
+      "wind_speed": 5.1,
+      "wind_gusts": 7.6,
+      "wind_dir": 309,
+      "cloud_cover": 3,
       "cloud_cover_low": 0,
-      "cloud_cover_mid": 0,
+      "cloud_cover_mid": 3,
       "cloud_cover_high": 0,
-      "dew_point_c": -7.7,
-      "temp_850hpa_c": 2.3,
+      "dew_point_c": -9.1,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 0,
@@ -2545,52 +2469,52 @@
     },
     {
       "time": "2026-12-30T08:00:00+01:00",
-      "temp_raw": -0.1,
+      "temp_raw": 0.2,
       "temp_corrected": -10.3,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -10.17,
-      "clarity": 1.0,
-      "wind_speed": 4.7,
-      "wind_gusts": 6.8,
-      "wind_dir": 302,
-      "cloud_cover": 8,
+      "correction_offset_c": -10.53,
+      "clarity": 0.85,
+      "wind_speed": 5.1,
+      "wind_gusts": 7.6,
+      "wind_dir": 309,
+      "cloud_cover": 29,
       "cloud_cover_low": 0,
-      "cloud_cover_mid": 7,
-      "cloud_cover_high": 1,
-      "dew_point_c": -7.3,
-      "temp_850hpa_c": 1.9,
+      "cloud_cover_mid": 27,
+      "cloud_cover_high": 3,
+      "dew_point_c": -9.0,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 0,
       "rain_eu_mm": 0.0,
       "snow_eu_cm": 0.0,
-      "picto": "clair",
+      "picto": "peu-nuageux",
       "is_day": true
     },
     {
       "time": "2026-12-30T09:00:00+01:00",
-      "temp_raw": 0.4,
-      "temp_corrected": -9.8,
+      "temp_raw": 0.7,
+      "temp_corrected": -11.0,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -10.2,
-      "clarity": 1.0,
-      "wind_speed": 3.4,
-      "wind_gusts": 7.2,
-      "wind_dir": 302,
-      "cloud_cover": 5,
+      "correction_offset_c": -11.68,
+      "clarity": 0.9,
+      "wind_speed": 4.1,
+      "wind_gusts": 7.6,
+      "wind_dir": 308,
+      "cloud_cover": 29,
       "cloud_cover_low": 0,
-      "cloud_cover_mid": 0,
-      "cloud_cover_high": 5,
-      "dew_point_c": -6.9,
-      "temp_850hpa_c": 1.7,
+      "cloud_cover_mid": 1,
+      "cloud_cover_high": 28,
+      "dew_point_c": -8.8,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 0,
       "rain_eu_mm": 0.0,
       "snow_eu_cm": 0.0,
-      "picto": "clair",
+      "picto": "peu-nuageux",
       "is_day": true
     },
     {
@@ -2601,15 +2525,15 @@
       "correction_period": "day",
       "correction_offset_c": null,
       "clarity": 0.0,
-      "wind_speed": 1.3,
-      "wind_gusts": 4.7,
-      "wind_dir": 304,
-      "cloud_cover": 64,
+      "wind_speed": 0.8,
+      "wind_gusts": 5.8,
+      "wind_dir": 297,
+      "cloud_cover": 71,
       "cloud_cover_low": 0,
       "cloud_cover_mid": 61,
-      "cloud_cover_high": 8,
-      "dew_point_c": -5.4,
-      "temp_850hpa_c": 1.7,
+      "cloud_cover_high": 24,
+      "dew_point_c": -6.3,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 0,
@@ -2620,46 +2544,46 @@
     },
     {
       "time": "2026-12-30T11:00:00+01:00",
-      "temp_raw": 4.7,
-      "temp_corrected": 4.7,
+      "temp_raw": 4.0,
+      "temp_corrected": 4.0,
       "corrected": false,
       "correction_period": "day",
       "correction_offset_c": null,
       "clarity": 0.0,
-      "wind_speed": 1.6,
-      "wind_gusts": 4.7,
-      "wind_dir": 153,
-      "cloud_cover": 80,
+      "wind_speed": 2.8,
+      "wind_gusts": 6.1,
+      "wind_dir": 140,
+      "cloud_cover": 83,
       "cloud_cover_low": 0,
-      "cloud_cover_mid": 62,
-      "cloud_cover_high": 43,
-      "dew_point_c": -5.7,
-      "temp_850hpa_c": 1.9,
+      "cloud_cover_mid": 63,
+      "cloud_cover_high": 54,
+      "dew_point_c": -7.8,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 0,
       "rain_eu_mm": 0.0,
       "snow_eu_cm": 0.0,
-      "picto": "tres-nuageux",
+      "picto": "couvert",
       "is_day": true
     },
     {
       "time": "2026-12-30T12:00:00+01:00",
-      "temp_raw": 6.2,
-      "temp_corrected": 6.2,
+      "temp_raw": 5.8,
+      "temp_corrected": 5.8,
       "corrected": false,
       "correction_period": "day",
       "correction_offset_c": null,
       "clarity": 0.0,
-      "wind_speed": 2.3,
-      "wind_gusts": 5.8,
-      "wind_dir": 231,
-      "cloud_cover": 92,
+      "wind_speed": 1.6,
+      "wind_gusts": 5.4,
+      "wind_dir": 207,
+      "cloud_cover": 84,
       "cloud_cover_low": 0,
-      "cloud_cover_mid": 68,
-      "cloud_cover_high": 71,
-      "dew_point_c": -6.1,
-      "temp_850hpa_c": 2.8,
+      "cloud_cover_mid": 57,
+      "cloud_cover_high": 64,
+      "dew_point_c": -6.8,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 0,
@@ -2670,21 +2594,21 @@
     },
     {
       "time": "2026-12-30T13:00:00+01:00",
-      "temp_raw": 6.3,
-      "temp_corrected": 6.3,
+      "temp_raw": 6.7,
+      "temp_corrected": 6.7,
       "corrected": false,
       "correction_period": "day",
       "correction_offset_c": null,
       "clarity": 0.0,
-      "wind_speed": 5.8,
-      "wind_gusts": 10.8,
-      "wind_dir": 270,
-      "cloud_cover": 92,
+      "wind_speed": 4.0,
+      "wind_gusts": 8.6,
+      "wind_dir": 260,
+      "cloud_cover": 90,
       "cloud_cover_low": 0,
       "cloud_cover_mid": 75,
-      "cloud_cover_high": 68,
-      "dew_point_c": -5.4,
-      "temp_850hpa_c": 3.4,
+      "cloud_cover_high": 59,
+      "dew_point_c": -7.1,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 0,
@@ -2701,15 +2625,15 @@
       "correction_period": "day",
       "correction_offset_c": null,
       "clarity": 0.0,
-      "wind_speed": 8.4,
-      "wind_gusts": 14.8,
-      "wind_dir": 280,
-      "cloud_cover": 99,
+      "wind_speed": 7.6,
+      "wind_gusts": 13.7,
+      "wind_dir": 278,
+      "cloud_cover": 98,
       "cloud_cover_low": 0,
-      "cloud_cover_mid": 72,
-      "cloud_cover_high": 95,
-      "dew_point_c": -4.2,
-      "temp_850hpa_c": 3.7,
+      "cloud_cover_mid": 76,
+      "cloud_cover_high": 91,
+      "dew_point_c": -3.8,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 0,
@@ -2726,15 +2650,15 @@
       "correction_period": "day",
       "correction_offset_c": null,
       "clarity": 0.0,
-      "wind_speed": 7.6,
-      "wind_gusts": 15.1,
-      "wind_dir": 278,
-      "cloud_cover": 93,
+      "wind_speed": 7.0,
+      "wind_gusts": 14.4,
+      "wind_dir": 282,
+      "cloud_cover": 91,
       "cloud_cover_low": 0,
-      "cloud_cover_mid": 64,
-      "cloud_cover_high": 75,
-      "dew_point_c": -3.7,
-      "temp_850hpa_c": 3.7,
+      "cloud_cover_mid": 68,
+      "cloud_cover_high": 72,
+      "dew_point_c": -2.9,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 0,
@@ -2745,21 +2669,21 @@
     },
     {
       "time": "2026-12-30T16:00:00+01:00",
-      "temp_raw": 4.1,
-      "temp_corrected": 2.4,
+      "temp_raw": 4.0,
+      "temp_corrected": 2.9,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -1.73,
-      "clarity": 0.5,
-      "wind_speed": 5.6,
-      "wind_gusts": 13.3,
-      "wind_dir": 285,
-      "cloud_cover": 96,
+      "correction_offset_c": -1.09,
+      "clarity": 0.25,
+      "wind_speed": 5.4,
+      "wind_gusts": 12.6,
+      "wind_dir": 290,
+      "cloud_cover": 100,
       "cloud_cover_low": 0,
-      "cloud_cover_mid": 63,
-      "cloud_cover_high": 85,
-      "dew_point_c": -2.6,
-      "temp_850hpa_c": 3.4,
+      "cloud_cover_mid": 64,
+      "cloud_cover_high": 100,
+      "dew_point_c": -2.7,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 0,
@@ -2770,49 +2694,49 @@
     },
     {
       "time": "2026-12-30T17:00:00+01:00",
-      "temp_raw": 1.7,
-      "temp_corrected": -1.5,
+      "temp_raw": 2.1,
+      "temp_corrected": 0.2,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -3.25,
-      "clarity": 0.81,
-      "wind_speed": 3.1,
-      "wind_gusts": 7.6,
-      "wind_dir": 201,
+      "correction_offset_c": -1.91,
+      "clarity": 0.44,
+      "wind_speed": 4.2,
+      "wind_gusts": 8.3,
+      "wind_dir": 301,
       "cloud_cover": 100,
       "cloud_cover_low": 0,
-      "cloud_cover_mid": 0,
+      "cloud_cover_mid": 71,
       "cloud_cover_high": 100,
-      "dew_point_c": -2.1,
-      "temp_850hpa_c": 2.8,
+      "dew_point_c": -2.9,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
-      "snow_depth_cm": 1,
+      "snow_depth_cm": 0,
       "rain_eu_mm": 0.0,
       "snow_eu_cm": 0.0,
-      "picto": "voile",
+      "picto": "couvert",
       "is_day": false
     },
     {
       "time": "2026-12-30T18:00:00+01:00",
-      "temp_raw": 0.1,
-      "temp_corrected": -4.0,
+      "temp_raw": 0.9,
+      "temp_corrected": -2.2,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -4.08,
-      "clarity": 0.81,
-      "wind_speed": 3.1,
-      "wind_gusts": 4.7,
-      "wind_dir": 249,
+      "correction_offset_c": -3.11,
+      "clarity": 0.62,
+      "wind_speed": 4.5,
+      "wind_gusts": 7.2,
+      "wind_dir": 299,
       "cloud_cover": 100,
       "cloud_cover_low": 0,
-      "cloud_cover_mid": 0,
+      "cloud_cover_mid": 7,
       "cloud_cover_high": 100,
-      "dew_point_c": -3.1,
-      "temp_850hpa_c": 2.5,
+      "dew_point_c": -2.9,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
-      "snow_depth_cm": 1,
+      "snow_depth_cm": 0,
       "rain_eu_mm": 0.0,
       "snow_eu_cm": 0.0,
       "picto": "voile",
@@ -2820,136 +2744,136 @@
     },
     {
       "time": "2026-12-30T19:00:00+01:00",
-      "temp_raw": -0.4,
-      "temp_corrected": -3.4,
+      "temp_raw": 0.3,
+      "temp_corrected": -2.1,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -3.02,
-      "clarity": 0.54,
-      "wind_speed": 3.0,
-      "wind_gusts": 5.4,
-      "wind_dir": 256,
+      "correction_offset_c": -2.44,
+      "clarity": 0.44,
+      "wind_speed": 3.9,
+      "wind_gusts": 6.8,
+      "wind_dir": 304,
       "cloud_cover": 100,
       "cloud_cover_low": 0,
-      "cloud_cover_mid": 73,
-      "cloud_cover_high": 100,
-      "dew_point_c": -2.8,
-      "temp_850hpa_c": 2.7,
-      "rain_mm": 0,
-      "snow_cm": 0,
-      "snow_depth_cm": 1,
-      "rain_eu_mm": 0.0,
-      "snow_eu_cm": 0.0,
-      "picto": "couvert",
-      "is_day": false
-    },
-    {
-      "time": "2026-12-30T20:00:00+01:00",
-      "temp_raw": -0.6,
-      "temp_corrected": -3.2,
-      "corrected": true,
-      "correction_period": "night",
-      "correction_offset_c": -2.64,
-      "clarity": 0.46,
-      "wind_speed": 2.4,
-      "wind_gusts": 4.3,
-      "wind_dir": 243,
-      "cloud_cover": 100,
-      "cloud_cover_low": 0,
-      "cloud_cover_mid": 18,
+      "cloud_cover_mid": 47,
       "cloud_cover_high": 100,
       "dew_point_c": -2.2,
-      "temp_850hpa_c": 2.5,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
-      "snow_depth_cm": 1,
+      "snow_depth_cm": 0,
       "rain_eu_mm": 0.0,
       "snow_eu_cm": 0.0,
       "picto": "voile",
       "is_day": false
     },
     {
-      "time": "2026-12-30T21:00:00+01:00",
-      "temp_raw": -1.1,
-      "temp_corrected": -3.3,
+      "time": "2026-12-30T20:00:00+01:00",
+      "temp_raw": 0.2,
+      "temp_corrected": -1.3,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -2.18,
-      "clarity": 0.36,
-      "wind_speed": 2.4,
-      "wind_gusts": 4.0,
-      "wind_dir": 243,
+      "correction_offset_c": -1.49,
+      "clarity": 0.25,
+      "wind_speed": 4.2,
+      "wind_gusts": 6.8,
+      "wind_dir": 301,
       "cloud_cover": 100,
-      "cloud_cover_low": 0,
-      "cloud_cover_mid": 66,
+      "cloud_cover_low": 80,
+      "cloud_cover_mid": 83,
       "cloud_cover_high": 100,
-      "dew_point_c": -2.1,
-      "temp_850hpa_c": 2.4,
+      "dew_point_c": -1.1,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
-      "snow_depth_cm": 1,
+      "snow_depth_cm": 0,
       "rain_eu_mm": 0.0,
       "snow_eu_cm": 0.0,
       "picto": "couvert",
+      "is_day": false
+    },
+    {
+      "time": "2026-12-30T21:00:00+01:00",
+      "temp_raw": 0.6,
+      "temp_corrected": -0.9,
+      "corrected": true,
+      "correction_period": "night",
+      "correction_offset_c": -1.47,
+      "clarity": 0.25,
+      "wind_speed": 3.8,
+      "wind_gusts": 6.5,
+      "wind_dir": 287,
+      "cloud_cover": 100,
+      "cloud_cover_low": 88,
+      "cloud_cover_mid": 100,
+      "cloud_cover_high": 100,
+      "dew_point_c": 0.1,
+      "temp_850hpa_c": null,
+      "rain_mm": 0,
+      "snow_cm": 0,
+      "snow_depth_cm": 0,
+      "rain_eu_mm": 0.0,
+      "snow_eu_cm": 0.0,
+      "picto": "brouillard",
       "is_day": false
     },
     {
       "time": "2026-12-30T22:00:00+01:00",
-      "temp_raw": -0.9,
-      "temp_corrected": -2.4,
+      "temp_raw": 0.8,
+      "temp_corrected": -0.7,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -1.52,
+      "correction_offset_c": -1.51,
       "clarity": 0.25,
-      "wind_speed": 1.6,
-      "wind_gusts": 3.6,
-      "wind_dir": 297,
+      "wind_speed": 3.4,
+      "wind_gusts": 6.1,
+      "wind_dir": 288,
       "cloud_cover": 100,
-      "cloud_cover_low": 65,
+      "cloud_cover_low": 95,
       "cloud_cover_mid": 100,
       "cloud_cover_high": 100,
-      "dew_point_c": -1.6,
-      "temp_850hpa_c": 2.5,
+      "dew_point_c": 0.3,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
-      "snow_depth_cm": 1,
+      "snow_depth_cm": 0,
       "rain_eu_mm": 0.0,
       "snow_eu_cm": 0.0,
-      "picto": "couvert",
+      "picto": "brouillard",
       "is_day": false
     },
     {
       "time": "2026-12-30T23:00:00+01:00",
-      "temp_raw": -0.6,
-      "temp_corrected": -2.2,
+      "temp_raw": 0.6,
+      "temp_corrected": -1.0,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -1.61,
+      "correction_offset_c": -1.63,
       "clarity": 0.25,
-      "wind_speed": 2.7,
-      "wind_gusts": 3.6,
-      "wind_dir": 293,
+      "wind_speed": 4.8,
+      "wind_gusts": 7.9,
+      "wind_dir": 283,
       "cloud_cover": 100,
-      "cloud_cover_low": 62,
+      "cloud_cover_low": 100,
       "cloud_cover_mid": 100,
       "cloud_cover_high": 100,
-      "dew_point_c": -1.3,
-      "temp_850hpa_c": 2.7,
+      "dew_point_c": 0.4,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
-      "snow_depth_cm": 1,
-      "rain_eu_mm": 0.1,
+      "snow_depth_cm": 0,
+      "rain_eu_mm": 0.2,
       "snow_eu_cm": 0.0,
-      "picto": "couvert",
+      "picto": "brouillard",
       "is_day": false
     },
     {
       "time": "2026-12-31T00:00:00+01:00",
       "temp_raw": -0.0,
-      "temp_corrected": -1.9,
+      "temp_corrected": -2.0,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -1.92,
+      "correction_offset_c": -2.0,
       "clarity": 0.25,
       "wind_speed": 2.2,
       "wind_gusts": 4.3,
@@ -2959,7 +2883,7 @@
       "cloud_cover_mid": 100,
       "cloud_cover_high": 100,
       "dew_point_c": -1.5,
-      "temp_850hpa_c": 2.4,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 1,
@@ -2974,7 +2898,7 @@
       "temp_corrected": -1.7,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -1.78,
+      "correction_offset_c": -1.85,
       "clarity": 0.25,
       "wind_speed": 1.1,
       "wind_gusts": 3.2,
@@ -2984,11 +2908,11 @@
       "cloud_cover_mid": 100,
       "cloud_cover_high": 100,
       "dew_point_c": -0.5,
-      "temp_850hpa_c": 2.4,
+      "temp_850hpa_c": null,
       "rain_mm": 0.2,
       "snow_cm": 0,
       "snow_depth_cm": 1,
-      "rain_eu_mm": 0.3,
+      "rain_eu_mm": 0.2,
       "snow_eu_cm": 0.0,
       "picto": "pluie-faible",
       "is_day": false
@@ -2996,10 +2920,10 @@
     {
       "time": "2026-12-31T02:00:00+01:00",
       "temp_raw": 0.2,
-      "temp_corrected": -1.5,
+      "temp_corrected": -1.6,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -1.74,
+      "correction_offset_c": -1.81,
       "clarity": 0.25,
       "wind_speed": 0.8,
       "wind_gusts": 1.4,
@@ -3009,7 +2933,7 @@
       "cloud_cover_mid": 100,
       "cloud_cover_high": 99,
       "dew_point_c": -0.1,
-      "temp_850hpa_c": 1.9,
+      "temp_850hpa_c": null,
       "rain_mm": 0.4,
       "snow_cm": 0,
       "snow_depth_cm": 1,
@@ -3021,10 +2945,10 @@
     {
       "time": "2026-12-31T03:00:00+01:00",
       "temp_raw": 0.4,
-      "temp_corrected": -1.4,
+      "temp_corrected": -1.5,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -1.84,
+      "correction_offset_c": -1.88,
       "clarity": 0.25,
       "wind_speed": 2.0,
       "wind_gusts": 2.5,
@@ -3034,22 +2958,22 @@
       "cloud_cover_mid": 100,
       "cloud_cover_high": 76,
       "dew_point_c": 0.1,
-      "temp_850hpa_c": 1.8,
+      "temp_850hpa_c": null,
       "rain_mm": 1.0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "rain_eu_mm": 1.0,
-      "snow_eu_cm": 0.6,
+      "rain_eu_mm": 0.5,
+      "snow_eu_cm": 1.5,
       "picto": "pluie-faible",
       "is_day": false
     },
     {
       "time": "2026-12-31T04:00:00+01:00",
       "temp_raw": 0.6,
-      "temp_corrected": -1.3,
+      "temp_corrected": -1.4,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -1.88,
+      "correction_offset_c": -1.98,
       "clarity": 0.25,
       "wind_speed": 1.5,
       "wind_gusts": 3.2,
@@ -3059,22 +2983,22 @@
       "cloud_cover_mid": 48,
       "cloud_cover_high": 55,
       "dew_point_c": 0.2,
-      "temp_850hpa_c": 1.7,
+      "temp_850hpa_c": null,
       "rain_mm": 0.7,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "rain_eu_mm": 1.2,
-      "snow_eu_cm": 1.1,
+      "rain_eu_mm": 0.2,
+      "snow_eu_cm": 1.4,
       "picto": "pluie-faible",
       "is_day": false
     },
     {
       "time": "2026-12-31T05:00:00+01:00",
       "temp_raw": 0.5,
-      "temp_corrected": -1.3,
+      "temp_corrected": -1.4,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -1.84,
+      "correction_offset_c": -1.94,
       "clarity": 0.25,
       "wind_speed": 2.3,
       "wind_gusts": 3.6,
@@ -3084,12 +3008,12 @@
       "cloud_cover_mid": 26,
       "cloud_cover_high": 97,
       "dew_point_c": 0.1,
-      "temp_850hpa_c": 1.7,
+      "temp_850hpa_c": null,
       "rain_mm": 0.6,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "rain_eu_mm": 0.6,
-      "snow_eu_cm": 1.9,
+      "rain_eu_mm": 0.2,
+      "snow_eu_cm": 0.2,
       "picto": "pluie-faible",
       "is_day": false
     },
@@ -3099,7 +3023,7 @@
       "temp_corrected": -1.6,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -1.8,
+      "correction_offset_c": -1.83,
       "clarity": 0.25,
       "wind_speed": 4.3,
       "wind_gusts": 5.4,
@@ -3109,22 +3033,22 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 62,
       "dew_point_c": -0.1,
-      "temp_850hpa_c": 1.9,
+      "temp_850hpa_c": null,
       "rain_mm": 0.1,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "rain_eu_mm": 0.4,
-      "snow_eu_cm": 0.6,
+      "rain_eu_mm": 0.0,
+      "snow_eu_cm": 0.0,
       "picto": "brouillard",
       "is_day": false
     },
     {
       "time": "2026-12-31T07:00:00+01:00",
       "temp_raw": 1.0,
-      "temp_corrected": -0.6,
+      "temp_corrected": -0.7,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -1.64,
+      "correction_offset_c": -1.72,
       "clarity": 0.23,
       "wind_speed": 7.6,
       "wind_gusts": 13.0,
@@ -3134,11 +3058,11 @@
       "cloud_cover_mid": 18,
       "cloud_cover_high": 3,
       "dew_point_c": 0.3,
-      "temp_850hpa_c": 2.4,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0.2,
       "snow_depth_cm": 2,
-      "rain_eu_mm": 0.1,
+      "rain_eu_mm": 0.0,
       "snow_eu_cm": 0.0,
       "picto": "neige",
       "is_day": false
@@ -3146,10 +3070,10 @@
     {
       "time": "2026-12-31T08:00:00+01:00",
       "temp_raw": 0.7,
-      "temp_corrected": -0.7,
+      "temp_corrected": -0.8,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -1.38,
+      "correction_offset_c": -1.52,
       "clarity": 0.2,
       "wind_speed": 13.8,
       "wind_gusts": 20.9,
@@ -3159,7 +3083,7 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -0.2,
-      "temp_850hpa_c": 2.7,
+      "temp_850hpa_c": null,
       "rain_mm": 0.1,
       "snow_cm": 0,
       "snow_depth_cm": 2,
@@ -3171,10 +3095,10 @@
     {
       "time": "2026-12-31T09:00:00+01:00",
       "temp_raw": 0.6,
-      "temp_corrected": -0.8,
+      "temp_corrected": -1.0,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -1.42,
+      "correction_offset_c": -1.61,
       "clarity": 0.2,
       "wind_speed": 19.4,
       "wind_gusts": 30.2,
@@ -3184,11 +3108,11 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -0.7,
-      "temp_850hpa_c": 2.4,
+      "temp_850hpa_c": null,
       "rain_mm": 0.1,
       "snow_cm": 0,
       "snow_depth_cm": 2,
-      "rain_eu_mm": 0.2,
+      "rain_eu_mm": 0.0,
       "snow_eu_cm": 0.0,
       "picto": "clair",
       "is_day": true
@@ -3209,7 +3133,7 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -1.3,
-      "temp_850hpa_c": 3.5,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
@@ -3234,7 +3158,7 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -1.8,
-      "temp_850hpa_c": 3.4,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
@@ -3259,7 +3183,7 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -3.5,
-      "temp_850hpa_c": 3.1,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 2,
@@ -3284,7 +3208,7 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -4.4,
-      "temp_850hpa_c": 3.0,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 1,
@@ -3309,7 +3233,7 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -4.4,
-      "temp_850hpa_c": 2.5,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 1,
@@ -3334,7 +3258,7 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -5.4,
-      "temp_850hpa_c": 2.3,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 1,
@@ -3359,7 +3283,7 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -5.1,
-      "temp_850hpa_c": 1.9,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 1,
@@ -3384,7 +3308,7 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -6.1,
-      "temp_850hpa_c": 1.2,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 1,
@@ -3409,7 +3333,7 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -4.4,
-      "temp_850hpa_c": 0.7,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0.1,
       "snow_depth_cm": 1,
@@ -3434,7 +3358,7 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -6.7,
-      "temp_850hpa_c": 0.2,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 1,
@@ -3459,7 +3383,7 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -7.8,
-      "temp_850hpa_c": -0.1,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 1,
@@ -3484,7 +3408,7 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -7.5,
-      "temp_850hpa_c": -0.4,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 1,
@@ -3509,7 +3433,7 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -8.0,
-      "temp_850hpa_c": -0.4,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 1,
@@ -3534,7 +3458,7 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -7.9,
-      "temp_850hpa_c": -0.6,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 1,
@@ -3559,7 +3483,7 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -7.9,
-      "temp_850hpa_c": -0.7,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 1,
@@ -3584,7 +3508,7 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -8.5,
-      "temp_850hpa_c": -1.0,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 1,
@@ -3609,7 +3533,7 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -9.2,
-      "temp_850hpa_c": -1.1,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 1,
@@ -3634,7 +3558,7 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -9.6,
-      "temp_850hpa_c": -1.2,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 1,
@@ -3649,7 +3573,7 @@
       "temp_corrected": -4.7,
       "corrected": false,
       "correction_period": "night",
-      "correction_offset_c": -0.04,
+      "correction_offset_c": -0.05,
       "clarity": 0.0,
       "wind_speed": 22.3,
       "wind_gusts": 36.0,
@@ -3659,7 +3583,7 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -9.8,
-      "temp_850hpa_c": -1.2,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 1,
@@ -3684,7 +3608,7 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -10.1,
-      "temp_850hpa_c": -1.3,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 1,
@@ -3709,7 +3633,7 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -10.1,
-      "temp_850hpa_c": -1.4,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 1,
@@ -3734,7 +3658,7 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -10.0,
-      "temp_850hpa_c": -1.2,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 1,
@@ -3746,10 +3670,10 @@
     {
       "time": "2027-01-01T08:00:00+01:00",
       "temp_raw": -3.9,
-      "temp_corrected": -6.4,
+      "temp_corrected": -6.6,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -2.48,
+      "correction_offset_c": -2.72,
       "clarity": 0.25,
       "wind_speed": 21.9,
       "wind_gusts": 51.5,
@@ -3759,7 +3683,7 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -10.3,
-      "temp_850hpa_c": -1.0,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 1,
@@ -3771,10 +3695,10 @@
     {
       "time": "2027-01-01T09:00:00+01:00",
       "temp_raw": -3.7,
-      "temp_corrected": -10.6,
+      "temp_corrected": -11.5,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -6.86,
+      "correction_offset_c": -7.82,
       "clarity": 0.67,
       "wind_speed": 5.5,
       "wind_gusts": 33.1,
@@ -3784,7 +3708,7 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -11.1,
-      "temp_850hpa_c": -0.5,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 1,
@@ -3809,7 +3733,7 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -10.6,
-      "temp_850hpa_c": 0.1,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 1,
@@ -3834,7 +3758,7 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -8.9,
-      "temp_850hpa_c": 0.6,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 1,
@@ -3859,7 +3783,7 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -8.0,
-      "temp_850hpa_c": 1.2,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 1,
@@ -3884,12 +3808,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -6.3,
-      "temp_850hpa_c": 1.1,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 1,
       "rain_eu_mm": 0.0,
-      "snow_eu_cm": 0.0,
+      "snow_eu_cm": 0.1,
       "picto": "clair",
       "is_day": true
     },
@@ -3909,12 +3833,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -5.0,
-      "temp_850hpa_c": 0.8,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 1,
       "rain_eu_mm": 0.0,
-      "snow_eu_cm": 0.6,
+      "snow_eu_cm": 0.1,
       "picto": "clair",
       "is_day": true
     },
@@ -3934,12 +3858,12 @@
       "cloud_cover_mid": 100,
       "cloud_cover_high": 100,
       "dew_point_c": -3.2,
-      "temp_850hpa_c": 0.4,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 1,
       "rain_eu_mm": 0.0,
-      "snow_eu_cm": 0.6,
+      "snow_eu_cm": 0.3,
       "picto": "couvert",
       "is_day": true
     },
@@ -3959,12 +3883,12 @@
       "cloud_cover_mid": 100,
       "cloud_cover_high": 100,
       "dew_point_c": -2.2,
-      "temp_850hpa_c": 0.0,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0.3,
       "snow_depth_cm": 2,
       "rain_eu_mm": 0.0,
-      "snow_eu_cm": 0.6,
+      "snow_eu_cm": 0.8,
       "picto": "neige",
       "is_day": true
     },
@@ -3984,7 +3908,7 @@
       "cloud_cover_mid": 100,
       "cloud_cover_high": 100,
       "dew_point_c": -2.9,
-      "temp_850hpa_c": -0.2,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 1.5,
       "snow_depth_cm": 3,
@@ -3999,7 +3923,7 @@
       "temp_corrected": -2.5,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -0.28,
+      "correction_offset_c": -0.26,
       "clarity": 0.07,
       "wind_speed": 16.6,
       "wind_gusts": 40.0,
@@ -4009,12 +3933,12 @@
       "cloud_cover_mid": 100,
       "cloud_cover_high": 100,
       "dew_point_c": -2.8,
-      "temp_850hpa_c": -0.4,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 3.0,
       "snow_depth_cm": 6,
       "rain_eu_mm": 0.0,
-      "snow_eu_cm": 1.8,
+      "snow_eu_cm": 2.7,
       "picto": "neige",
       "is_day": false
     },
@@ -4034,22 +3958,22 @@
       "cloud_cover_mid": 100,
       "cloud_cover_high": 100,
       "dew_point_c": -2.7,
-      "temp_850hpa_c": -0.2,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 3.4,
       "snow_depth_cm": 10,
       "rain_eu_mm": 0.0,
-      "snow_eu_cm": 1.8,
+      "snow_eu_cm": 2.8,
       "picto": "neige",
       "is_day": false
     },
     {
       "time": "2027-01-01T20:00:00+01:00",
       "temp_raw": -2.2,
-      "temp_corrected": -2.8,
+      "temp_corrected": -2.9,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -0.64,
+      "correction_offset_c": -0.69,
       "clarity": 0.12,
       "wind_speed": 16.0,
       "wind_gusts": 29.2,
@@ -4059,12 +3983,12 @@
       "cloud_cover_mid": 100,
       "cloud_cover_high": 100,
       "dew_point_c": -2.8,
-      "temp_850hpa_c": 0.2,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 2.9,
       "snow_depth_cm": 13,
       "rain_eu_mm": 0.0,
-      "snow_eu_cm": 1.1,
+      "snow_eu_cm": 1.8,
       "picto": "neige",
       "is_day": false
     },
@@ -4084,12 +4008,12 @@
       "cloud_cover_mid": 100,
       "cloud_cover_high": 100,
       "dew_point_c": -2.4,
-      "temp_850hpa_c": 1.0,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 2.7,
       "snow_depth_cm": 16,
       "rain_eu_mm": 0.0,
-      "snow_eu_cm": 1.1,
+      "snow_eu_cm": 1.8,
       "picto": "neige",
       "is_day": false
     },
@@ -4099,7 +4023,7 @@
       "temp_corrected": -2.0,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -1.11,
+      "correction_offset_c": -1.13,
       "clarity": 0.18,
       "wind_speed": 13.5,
       "wind_gusts": 20.2,
@@ -4109,12 +4033,12 @@
       "cloud_cover_mid": 100,
       "cloud_cover_high": 100,
       "dew_point_c": -1.6,
-      "temp_850hpa_c": 1.7,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 2.5,
       "snow_depth_cm": 18,
       "rain_eu_mm": 0.0,
-      "snow_eu_cm": 1.1,
+      "snow_eu_cm": 1.8,
       "picto": "neige",
       "is_day": false
     },
@@ -4124,7 +4048,7 @@
       "temp_corrected": -1.9,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -1.27,
+      "correction_offset_c": -1.34,
       "clarity": 0.2,
       "wind_speed": 13.3,
       "wind_gusts": 21.2,
@@ -4134,12 +4058,12 @@
       "cloud_cover_mid": 92,
       "cloud_cover_high": 100,
       "dew_point_c": -1.3,
-      "temp_850hpa_c": 2.4,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 1.6,
       "snow_depth_cm": 19,
-      "rain_eu_mm": 1.1,
-      "snow_eu_cm": 0.0,
+      "rain_eu_mm": 0.0,
+      "snow_eu_cm": 0.8,
       "picto": "neige",
       "is_day": false
     },
@@ -4149,7 +4073,7 @@
       "temp_corrected": -2.5,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -1.48,
+      "correction_offset_c": -1.55,
       "clarity": 0.21,
       "wind_speed": 10.0,
       "wind_gusts": 20.5,
@@ -4159,12 +4083,12 @@
       "cloud_cover_mid": 53,
       "cloud_cover_high": 61,
       "dew_point_c": -1.7,
-      "temp_850hpa_c": 3.0,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 1.1,
       "snow_depth_cm": 20,
-      "rain_eu_mm": 1.1,
-      "snow_eu_cm": 0.0,
+      "rain_eu_mm": 0.0,
+      "snow_eu_cm": 0.8,
       "picto": "neige",
       "is_day": false
     },
@@ -4174,7 +4098,7 @@
       "temp_corrected": -3.2,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -1.17,
+      "correction_offset_c": -1.21,
       "clarity": 0.16,
       "wind_speed": 15.3,
       "wind_gusts": 23.0,
@@ -4184,12 +4108,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 3,
       "dew_point_c": -2.8,
-      "temp_850hpa_c": 3.7,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0.9,
       "snow_depth_cm": 21,
-      "rain_eu_mm": 1.1,
-      "snow_eu_cm": 0.0,
+      "rain_eu_mm": 0.0,
+      "snow_eu_cm": 0.8,
       "picto": "neige",
       "is_day": false
     },
@@ -4199,7 +4123,7 @@
       "temp_corrected": -4.4,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -1.28,
+      "correction_offset_c": -1.33,
       "clarity": 0.17,
       "wind_speed": 16.4,
       "wind_gusts": 30.6,
@@ -4209,22 +4133,22 @@
       "cloud_cover_mid": 1,
       "cloud_cover_high": 0,
       "dew_point_c": -4.0,
-      "temp_850hpa_c": 4.3,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0.3,
       "snow_depth_cm": 21,
-      "rain_eu_mm": 0.3,
-      "snow_eu_cm": 0.0,
+      "rain_eu_mm": 0.0,
+      "snow_eu_cm": 0.1,
       "picto": "neige",
       "is_day": false
     },
     {
       "time": "2027-01-02T03:00:00+01:00",
       "temp_raw": -3.2,
-      "temp_corrected": -4.8,
+      "temp_corrected": -4.9,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -1.61,
+      "correction_offset_c": -1.66,
       "clarity": 0.19,
       "wind_speed": 18.1,
       "wind_gusts": 27.0,
@@ -4234,12 +4158,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -5.3,
-      "temp_850hpa_c": 5.1,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0.1,
       "snow_depth_cm": 21,
-      "rain_eu_mm": 0.3,
-      "snow_eu_cm": 0.0,
+      "rain_eu_mm": 0.0,
+      "snow_eu_cm": 0.1,
       "picto": "neige",
       "is_day": false
     },
@@ -4249,7 +4173,7 @@
       "temp_corrected": -3.2,
       "corrected": true,
       "correction_period": "night",
-      "correction_offset_c": -0.8,
+      "correction_offset_c": -0.84,
       "clarity": 0.08,
       "wind_speed": 26.5,
       "wind_gusts": 40.7,
@@ -4259,12 +4183,12 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -6.7,
-      "temp_850hpa_c": 5.6,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 20,
-      "rain_eu_mm": 0.3,
-      "snow_eu_cm": 0.0,
+      "rain_eu_mm": 0.0,
+      "snow_eu_cm": 0.1,
       "picto": "clair",
       "is_day": false
     },
@@ -4284,7 +4208,7 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -6.7,
-      "temp_850hpa_c": 5.9,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 20,
@@ -4309,7 +4233,7 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 63,
       "dew_point_c": -6.4,
-      "temp_850hpa_c": 6.3,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 20,
@@ -4334,7 +4258,7 @@
       "cloud_cover_mid": 35,
       "cloud_cover_high": 100,
       "dew_point_c": -6.1,
-      "temp_850hpa_c": 6.6,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 19,
@@ -4359,7 +4283,7 @@
       "cloud_cover_mid": 100,
       "cloud_cover_high": 87,
       "dew_point_c": -5.1,
-      "temp_850hpa_c": 7.0,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 19,
@@ -4384,7 +4308,7 @@
       "cloud_cover_mid": 72,
       "cloud_cover_high": 0,
       "dew_point_c": -4.5,
-      "temp_850hpa_c": 7.4,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 19,
@@ -4409,7 +4333,7 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -3.3,
-      "temp_850hpa_c": 7.6,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 18,
@@ -4434,7 +4358,7 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 25,
       "dew_point_c": -2.4,
-      "temp_850hpa_c": 7.6,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 18,
@@ -4459,7 +4383,7 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 33,
       "dew_point_c": -1.7,
-      "temp_850hpa_c": 7.5,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 17,
@@ -4484,7 +4408,7 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 57,
       "dew_point_c": -1.0,
-      "temp_850hpa_c": 7.4,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0,
       "snow_depth_cm": 17,
@@ -4509,7 +4433,7 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 36,
       "dew_point_c": 0.1,
-      "temp_850hpa_c": 7.5,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0.1,
       "snow_depth_cm": 16,
@@ -4534,7 +4458,7 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": 0.3,
-      "temp_850hpa_c": 7.7,
+      "temp_850hpa_c": null,
       "rain_mm": 0,
       "snow_cm": 0.3,
       "snow_depth_cm": 16,
@@ -4559,7 +4483,7 @@
       "cloud_cover_mid": 65,
       "cloud_cover_high": 0,
       "dew_point_c": 0.1,
-      "temp_850hpa_c": 7.8,
+      "temp_850hpa_c": null,
       "rain_mm": 0.6,
       "snow_cm": 0,
       "snow_depth_cm": 15,
@@ -4584,7 +4508,7 @@
       "cloud_cover_mid": 0,
       "cloud_cover_high": 0,
       "dew_point_c": -0.4,
-      "temp_850hpa_c": 8.0,
+      "temp_850hpa_c": null,
       "rain_mm": 0.6,
       "snow_cm": 0,
       "snow_depth_cm": 15,
